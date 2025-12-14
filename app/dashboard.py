@@ -23,7 +23,7 @@ def load_data():
     base_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
     df_path = os.path.join(base_path, 'data', 'processed', 'all_products_cleaned.csv')
-    compare_path = os.path.join(base_path, 'data', 'processed', 'price_comparison.csv')
+    compare_path = os.path.join(base_path, 'data', 'processed', 'price_comparison_wide.csv')
 
     df = pd.read_csv(df_path) if os.path.exists(df_path) else pd.DataFrame()
     df_compare = pd.read_csv(compare_path) if os.path.exists(compare_path) else pd.DataFrame()
@@ -186,13 +186,22 @@ elif page == "So sanh gia":
 
         # Bang so sanh
         st.subheader("Chi tiet so sanh")
-        display_cols = ['product_key', 'category', 'cheapest_store', 'min_price', 'max_price', 'price_diff', 'price_diff_pct']
+
+        # Tinh max_price va price_diff neu chua co
+        stores = ['Bach Hoa Xanh', 'WinMart', 'KingFoodMart']
+        existing_stores = [s for s in stores if s in df_comp_filtered.columns]
+        if 'max_price' not in df_comp_filtered.columns:
+            df_comp_filtered['max_price'] = df_comp_filtered[existing_stores].max(axis=1)
+        if 'price_diff' not in df_comp_filtered.columns:
+            df_comp_filtered['price_diff'] = df_comp_filtered['max_price'] - df_comp_filtered['min_price']
+
+        display_cols = ['product_name', 'category', 'cheapest_store', 'min_price', 'max_price', 'price_diff', 'price_diff_pct']
         display_cols = [c for c in display_cols if c in df_comp_filtered.columns]
 
         st.dataframe(
             df_comp_filtered[display_cols].sort_values('price_diff_pct', ascending=False).head(50),
             column_config={
-                "product_key": "San pham",
+                "product_name": "San pham",
                 "category": "Danh muc",
                 "cheapest_store": "Re nhat",
                 "min_price": st.column_config.NumberColumn("Gia thap", format="%d"),
