@@ -1,6 +1,21 @@
-# So Sanh Gia Sieu Thi
+# Phân tích dữ liệu giá siêu thị online
+## Ứng dụng Machine Learning trong phân loại sản phẩm và dự đoán giá
 
-Du an phan tich va so sanh gia san pham giua 3 sieu thi: **Bach Hoa Xanh**, **WinMart**, **KingFoodMart**.
+## Mục tiêu ứng dụng
+
+1. **Thu thập dữ liệu giá** từ 3 siêu thị online: Bách Hóa Xanh, WinMart, KingFoodMart
+
+2. **Chuẩn hóa và ghép nối sản phẩm** cùng loại giữa các siêu thị bằng thuật toán Fuzzy Matching + Union-Find
+
+3. **Phân tích khám phá dữ liệu (EDA):**
+   - So sánh giá cùng sản phẩm giữa các siêu thị
+   - Xác định siêu thị có giá tốt nhất theo từng danh mục
+   - Phân tích tình hình khuyến mãi
+
+4. **Ứng dụng Machine Learning:**
+   - Phân nhóm sản phẩm (Clustering) để tìm "deal tốt"
+   - Phân loại sản phẩm theo phân khúc giá (Classification)
+   - Dự đoán giá sản phẩm (Regression)
 
 ## Cau truc thu muc
 

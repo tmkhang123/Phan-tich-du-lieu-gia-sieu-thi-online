@@ -1,0 +1,954 @@
+﻿match_group,n_stores,product_name,category,Bach Hoa Xanh,WinMart,KingFoodMart,min_price,cheapest_store,price_diff_pct
+G0001,3,Chỉ nha khoa Oral-B Essential Floss 50m,Cham Soc Ca Nhan,65000.0,63900.0,54000.0,54000.0,KingFoodMart,20.4
+G0002,3,Bàn chải Colgate 5-9 tuổi lông siêu mềm,Khac,37000.0,18000.0,40000.0,18000.0,WinMart,122.2
+G0003,3,Băng siêu ban đêm Kotex 12 miếng 28cm,Cham Soc Ca Nhan,45000.0,43900.0,48000.0,43900.0,WinMart,9.3
+G0004,3,Băng hàng ngày Diana Sensi Cool Fresh 15.5cm,Cham Soc Ca Nhan,23000.0,22900.0,22500.0,22500.0,KingFoodMart,2.2
+G0005,3,Băng ban đêm Laurier Safety Night 35cm,Cham Soc Ca Nhan,28000.0,26800.0,50000.0,26800.0,WinMart,86.6
+G0007,3,Hộp 9 cái bánh bông lan cuộn kem sữa Tipo,Banh Keo,31000.0,27900.0,29000.0,27900.0,WinMart,11.1
+G0008,3,Hộp 10 cái bánh bông lan cuộn kem dâu Solite,Banh Keo,30500.0,28100.0,29000.0,28100.0,WinMart,8.5
+G0010,3,Hộp 12 cái bánh bông lan kem bơ sữa Solite,Banh Keo,54000.0,53100.0,52500.0,52500.0,KingFoodMart,2.9
+G0011,3,Hộp 6 cái bánh kem trứng Custas,Banh Keo,33000.0,60000.0,60000.0,33000.0,Bach Hoa Xanh,81.8
+G0012,3,Bánh trứng chà bông Karo Richy túi 156g,Banh Keo,15000.0,28500.0,25500.0,15000.0,Bach Hoa Xanh,90.0
+G0014,3,Bánh bouchee Lotte Chocolat phô mai 162g,Banh Keo,31500.0,29900.0,30000.0,29900.0,WinMart,5.4
+G0018,3,Bánh que Lotte Toppo nhân kem dâu hộp 40g,Banh Keo,18000.0,17000.0,18500.0,17000.0,WinMart,8.8
+G0019,3,Bánh que Lotte Toppo ca cao nhân socola hộp 40g,Banh Keo,18000.0,17200.0,19500.0,17200.0,WinMart,13.4
+G0022,3,Bánh gạo Nhật mini vị mật ong Ichi 120g,Banh Keo,21000.0,42500.0,23000.0,21000.0,Bach Hoa Xanh,102.4
+G0023,3,Bánh gạo nướng vị tảo biển Orion An gói 111.3g,Banh Keo,18000.0,19900.0,22500.0,18000.0,Bach Hoa Xanh,25.0
+G0024,3,Bánh gạo nướng vị tự nhiên Orion An gói 151.2g,Banh Keo,18000.0,20900.0,22500.0,18000.0,Bach Hoa Xanh,25.0
+G0025,3,Bánh gạo vị ngọt Richy Jinju gói 303g,Banh Keo,40000.0,41300.0,21000.0,21000.0,KingFoodMart,96.7
+G0026,3,Bánh gạo ngọt vị phô mai ngô One One gói 118g,Banh Keo,31000.0,33000.0,35000.0,31000.0,Bach Hoa Xanh,12.9
+G0027,3,Bánh pía chay sầu riêng Bảo Minh gói 150g,Banh Keo,24000.0,10900.0,19000.0,10900.0,WinMart,120.2
+G0028,3,Bánh pía khoai môn sầu riêng Thiên Lương gói 150g,Banh Keo,26000.0,65500.0,28000.0,26000.0,Bach Hoa Xanh,151.9
+G0030,3,Bánh phồng mực Sa Giang gói 100g,Banh Keo,9500.0,12200.0,11000.0,9500.0,Bach Hoa Xanh,28.4
+G0031,3,Bánh quế vị kem socola Cosy gói 117.6g,Banh Keo,14500.0,15200.0,15000.0,14500.0,Bach Hoa Xanh,4.8
+G0033,3,Bánh quế vị kem dâu Cosy gói 117.6g,Banh Keo,14500.0,15200.0,15000.0,14500.0,Bach Hoa Xanh,4.8
+G0034,3,Bánh quy sữa Cosy Marie 120g,Banh Keo,18000.0,19400.0,30000.0,18000.0,Bach Hoa Xanh,66.7
+G0036,3,Bánh quy phô mai Gery 180g,Banh Keo,38000.0,16800.0,17000.0,16800.0,WinMart,126.2
+G0037,3,Bánh cá vị tôm nướng Orion Marine Boy 35g,Banh Keo,13000.0,14100.0,13500.0,13000.0,Bach Hoa Xanh,8.5
+G0039,3,Bánh quy kem vani Oreo 20.4g,Banh Keo,6200.0,9600.0,17500.0,6200.0,Bach Hoa Xanh,182.3
+G0040,3,Bánh quy kem socola Oreo 119.6g,Banh Keo,18000.0,6400.0,17500.0,6400.0,WinMart,181.2
+G0042,3,Bánh quy bơ Danisa 454g,Banh Keo,60000.0,61600.0,62000.0,60000.0,Bach Hoa Xanh,3.3
+G0043,3,Bánh cracker vị rau AFC Dinh Dưỡng 8 gói,Banh Keo,31000.0,29600.0,27000.0,27000.0,KingFoodMart,14.8
+G0050,3,Hộp 3 cái bao cao su Durex Kingtex 3s 49mm,Cham Soc Ca Nhan,45000.0,41000.0,34000.0,34000.0,KingFoodMart,32.4
+G0056,3,Dầu hào chay Maggi 350g,Sua,27000.0,26400.0,13300.0,13300.0,KingFoodMart,103.0
+G0057,3,Giấm táo Ottogi 450ml,Sua,25000.0,23500.0,14700.0,14700.0,KingFoodMart,70.1
+G0058,3,Sốt dầu dấm salad Nam Dương 250g,Sua,14000.0,20200.0,19500.0,14000.0,Bach Hoa Xanh,44.3
+G0060,3,Bột chiên giòn Aji-Quick gói 150g,Do Kho,11000.0,8900.0,8500.0,8500.0,KingFoodMart,29.4
+G0061,3,Bột mì đa dụng Meizan cao cấp gói 500g,Do Kho,14000.0,12900.0,16000.0,12900.0,WinMart,24.0
+G0064,3,Ngũ cốc Nestlé Koko Krunch vị socola hộp 150g,Do Kho,69000.0,70500.0,69000.0,69000.0,Bach Hoa Xanh,2.2
+G0071,3,Cà phê Classic Trung Nguyên Legend 204g,Ca Phe Tra,54000.0,74800.0,108000.0,54000.0,Bach Hoa Xanh,100.0
+G0072,3,Cà phê sữa VinaCafé Gold Original 800g,Ca Phe Tra,95000.0,138000.0,82000.0,82000.0,KingFoodMart,68.3
+G0074,3,Cà phê sữa NesCafé 3 in 1 đậm đà hài hòa 736g,Ca Phe Tra,61000.0,80500.0,80000.0,61000.0,Bach Hoa Xanh,32.0
+G0075,3,Cà phê Trung Nguyên sáng tạo 5 340g,Ca Phe Tra,92500.0,94000.0,91000.0,91000.0,KingFoodMart,3.3
+G0076,3,Cà phê Trung Nguyên Nâu sức sống đại ngàn 500g,Ca Phe Tra,132000.0,139400.0,132000.0,132000.0,Bach Hoa Xanh,5.6
+G0077,3,Cà phê Trung Nguyên chế phin 1 500g,Ca Phe Tra,143000.0,301000.0,163000.0,143000.0,Bach Hoa Xanh,110.5
+G0078,3,Cà phê Trung Nguyên I khát vọng khởi nghiệp 500g,Ca Phe Tra,105000.0,110000.0,110000.0,105000.0,Bach Hoa Xanh,4.8
+G0080,3,Tôm viên Fcook Hoa Doanh gói 200g,Hai San,23500.0,25000.0,26500.0,23500.0,Bach Hoa Xanh,12.8
+G0082,3,Bò viên Hoa Doanh gói 200g,Hai San,42000.0,52000.0,36000.0,36000.0,KingFoodMart,44.4
+G0083,3,Hạt hướng dương nguyên vị Chacheer 130g,Do Kho,27000.0,29900.0,15900.0,15900.0,KingFoodMart,88.1
+G0084,3,Hạt hướng dương vị dừa Chacheer 130g,Do Kho,27000.0,29900.0,27000.0,27000.0,Bach Hoa Xanh,10.7
+G0086,3,Snack đậu phộng vị mực cay Pinattsu Oishi 80g,Do Kho,12000.0,11000.0,12000.0,11000.0,WinMart,9.1
+G0087,3,Chân gà bách thảo Hey Yo gói 45g,Do Kho,11000.0,11300.0,12000.0,11000.0,Bach Hoa Xanh,9.1
+G0088,3,Chả giò rế thịt Vissan 500g,Thuc Pham Che Bien,55000.0,71300.0,74000.0,55000.0,Bach Hoa Xanh,34.5
+G0089,3,Chả giò da xốp tôm và thịt Cầu Tre gói 400g,Thuc Pham Che Bien,59000.0,76900.0,77000.0,59000.0,Bach Hoa Xanh,30.5
+G0091,3,Chả giò đặc biệt hải sản Cầu Tre gói 500g,Thuc Pham Che Bien,73500.0,67900.0,75000.0,67900.0,WinMart,10.5
+G0092,3,Cháo thịt bò Vifon 70g,Thuc Pham Che Bien,10400.0,3800.0,3900.0,3800.0,WinMart,173.7
+G0093,3,Cháo yến chay Yến Việt rau nấm gói 50g,Thuc Pham Che Bien,11000.0,10500.0,11000.0,10500.0,WinMart,4.8
+G0094,3,Cháo yến vị gà Yến Việt 50g,Thuc Pham Che Bien,11000.0,10500.0,11000.0,10500.0,WinMart,4.8
+G0095,3,Cháo tươi cá hồi cải bó xôi SG Food Baby 240g,Thuc Pham Che Bien,25000.0,25000.0,25000.0,25000.0,Bach Hoa Xanh,0.0
+G0096,3,Cháo thịt gà thật Vifon 70g,Thuc Pham Che Bien,10400.0,8400.0,10500.0,8400.0,WinMart,25.0
+G0099,3,Tiêu xanh,Rau Cu Qua,9500.0,8500.0,12900.0,8500.0,WinMart,51.8
+G0102,3,Dầu hướng dương Meizan 1 lít,Gia Vi,69000.0,72400.0,65000.0,65000.0,KingFoodMart,11.4
+G0103,3,Dầu gội sạch gàu Clear mát lạnh bạc hà 854ml,Cham Soc Ca Nhan,172000.0,133000.0,181000.0,133000.0,WinMart,36.1
+G0104,3,Dầu gội Sunsilk Natural ngăn tóc gãy rụng 380ml,Cham Soc Ca Nhan,98000.0,85500.0,145000.0,85500.0,WinMart,69.6
+G0105,3,Dầu gội sạch gàu Clear 9 thảo dược cổ truyền 618ml,Cham Soc Ca Nhan,85000.0,215000.0,215000.0,85000.0,Bach Hoa Xanh,152.9
+G0106,3,Dầu gội 621ml và kem xả 327ml Dove phục hồi hư tổn,Cham Soc Ca Nhan,85000.0,149900.0,184000.0,85000.0,Bach Hoa Xanh,116.5
+G0107,3,Dầu gội Tsubaki dưỡng tóc bồng bềnh 450ml,Cham Soc Ca Nhan,216000.0,184600.0,170000.0,170000.0,KingFoodMart,27.1
+G0109,3,Dầu gội dược liệu Nguyên Xuân dưỡng tóc 250ml,Cham Soc Ca Nhan,97000.0,68800.0,78000.0,68800.0,WinMart,41.0
+G0111,3,Dầu gội Pantene ngăn rụng tóc 600ml,Cham Soc Ca Nhan,54500.0,104000.0,95000.0,54500.0,Bach Hoa Xanh,90.8
+G0114,3,Dầu gội Head & Shoulders bạc hà 480ml,Cham Soc Ca Nhan,89500.0,69800.0,191000.0,69800.0,WinMart,173.6
+G0115,3,Dầu gội Dove ngăn gãy rụng 291ml,Cham Soc Ca Nhan,85000.0,149900.0,147000.0,85000.0,Bach Hoa Xanh,76.4
+G0116,3,Tắm gội Clear men 3 in 1 bạc hà mát lạnh 618ml,Cham Soc Ca Nhan,107000.0,80000.0,214000.0,80000.0,WinMart,167.5
+G0117,3,Dầu gội Sunsilk mềm mượt diệu kỳ 311ml,Cham Soc Ca Nhan,85000.0,95300.0,149000.0,85000.0,Bach Hoa Xanh,75.3
+G0118,3,Dầu gội sạch gàu Romano Classic hương nước hoa 180g,Cham Soc Ca Nhan,70000.0,120800.0,149000.0,70000.0,Bach Hoa Xanh,112.9
+G0119,3,Dầu gội Pantene phục hồi hư tổn 650ml,Cham Soc Ca Nhan,132000.0,189000.0,178000.0,132000.0,Bach Hoa Xanh,43.2
+G0121,3,Dầu xả Sunsilk óng mượt rạng ngời 653ml,Cham Soc Ca Nhan,85000.0,95300.0,97000.0,85000.0,Bach Hoa Xanh,14.1
+G0123,3,Dầu xả Sunsilk mềm mượt diệu kỳ 653ml,Cham Soc Ca Nhan,85000.0,95300.0,90000.0,85000.0,Bach Hoa Xanh,12.1
+G0125,3,Xịt côn trùng ARS không mùi 600ml,Do Dung Gia Dinh,69000.0,68700.0,73000.0,68700.0,WinMart,6.3
+G0127,3,1 cán & 4 lưỡi dao cạo Gillette Flexi,Khac,75000.0,50100.0,31500.0,31500.0,KingFoodMart,138.1
+G0128,3,Dao cạo Gillette Vector 2 lưỡi,Khac,34500.0,34500.0,35500.0,34500.0,Bach Hoa Xanh,2.9
+G0131,3,Đường mía thiên nhiên Biên Hòa gói 1kg,Gia Vi,33500.0,38000.0,37500.0,33500.0,Bach Hoa Xanh,13.4
+G0132,3,Đường mía trắng Biên Hòa gói 1kg,Gia Vi,29000.0,18600.0,18500.0,18500.0,KingFoodMart,56.8
+G0134,3,Xốt sườn xào chua ngọt SG Food 70g,Gia Vi,9500.0,11600.0,12000.0,9500.0,Bach Hoa Xanh,26.3
+G0135,3,Xốt nấu bò kho Cholimex 90g,Gia Vi,10500.0,11100.0,11000.0,10500.0,Bach Hoa Xanh,5.7
+G0136,3,Bột ngọt Meizan 400g,Gia Vi,32000.0,30100.0,32000.0,30100.0,WinMart,6.3
+G0138,3,Hạt nêm nấm hương Knorr gói 800g,Gia Vi,45000.0,45000.0,22000.0,22000.0,KingFoodMart,104.5
+G0140,3,Bột canh nấm Vifon 200g,Gia Vi,6200.0,6600.0,6600.0,6200.0,Bach Hoa Xanh,6.5
+G0141,3,Hạt nêm Maggi nấm hương 450g,Gia Vi,52500.0,26300.0,26000.0,26000.0,KingFoodMart,101.9
+G0142,3,Hạt nêm vị heo Neptune 380g,Gia Vi,27300.0,36100.0,20000.0,20000.0,KingFoodMart,80.5
+G0143,3,Kem đánh răng P/S trà xanh 230g,Cham Soc Ca Nhan,22500.0,46200.0,40000.0,22500.0,Bach Hoa Xanh,105.3
+G0145,3,Kem đánh răng P/S baking soda hương thảo 230g,Cham Soc Ca Nhan,35000.0,39800.0,48500.0,35000.0,Bach Hoa Xanh,38.6
+G0148,3,Kem đánh răng Closeup bạc hà 230g,Cham Soc Ca Nhan,40000.0,53100.0,54000.0,40000.0,Bach Hoa Xanh,35.0
+G0149,3,Kem đánh răng Sensodyne Repair & Protect 100g,Cham Soc Ca Nhan,97000.0,98100.0,102000.0,97000.0,Bach Hoa Xanh,5.2
+G0150,3,Kem đánh răng Sensodyne bảo vệ nướu 100g,Cham Soc Ca Nhan,35000.0,40300.0,75000.0,35000.0,Bach Hoa Xanh,114.3
+G0151,3,Kem đánh răng Sensodyne giảm ê buốt 160g,Cham Soc Ca Nhan,93000.0,93300.0,99000.0,93000.0,Bach Hoa Xanh,6.5
+G0153,3,Kem đánh răng trẻ em 2-6 tuổi P/S hương dâu 90g,Khac,40000.0,19700.0,34000.0,19700.0,WinMart,103.0
+G0155,3,Kẹo xoài muối ớt Alpenliebe (kg),Banh Keo,17500.0,16500.0,7000.0,7000.0,KingFoodMart,150.0
+G0156,3,Kẹo mút dâu Chupa Chups Surprise 12g,Banh Keo,21800.0,12600.0,13000.0,12600.0,WinMart,73.0
+G0159,3,Kẹo trái cây Skittles Original 100g,Banh Keo,18500.0,51000.0,24000.0,18500.0,Bach Hoa Xanh,175.7
+G0160,3,Kẹo sữa caramen Alpenliebe 115.5g,Banh Keo,17500.0,16500.0,17500.0,16500.0,WinMart,6.1
+G0161,3,Kẹo dẻo xoài lắc muối ớt Orion Boom 23.5g,Banh Keo,6200.0,12900.0,14000.0,6200.0,Bach Hoa Xanh,125.8
+G0163,3,Kẹo mềm hương đào Alpenliebe 91g,Banh Keo,15400.0,16100.0,8000.0,8000.0,KingFoodMart,101.2
+G0164,3,Kẹo dẻo mì Jajang Play More 60g,Banh Keo,39000.0,32300.0,39500.0,32300.0,WinMart,22.3
+G0165,3,Kẹo dẻo boom nho Orion 91g,Banh Keo,12300.0,12500.0,14000.0,12300.0,Bach Hoa Xanh,13.8
+G0166,3,Kẹo dẻo trái cây Haribo Worms 80g,Banh Keo,29500.0,28800.0,32000.0,28800.0,WinMart,11.1
+G0167,3,Kẹo dẻo Yupi Burger 84g,Banh Keo,26000.0,33200.0,33000.0,26000.0,Bach Hoa Xanh,27.7
+G0169,3,Kẹo dẻo Chupa Chups Sour Belts 56g,Banh Keo,15400.0,24400.0,15000.0,15000.0,KingFoodMart,62.7
+G0171,3,Kẹo dẻo Haribo Starmix 80g,Banh Keo,29500.0,52500.0,32000.0,29500.0,Bach Hoa Xanh,78.0
+G0172,3,Kẹo dẻo trái cây Haribo Goldbears 80g,Banh Keo,29500.0,18900.0,32000.0,18900.0,WinMart,69.3
+G0173,3,Kẹo mềm hương trái cây Sugus 210g,Banh Keo,46500.0,42200.0,53500.0,42200.0,WinMart,26.8
+G0178,3,Xịt khử mùi toàn thân Romano Gentleman 150ml,Cham Soc Ca Nhan,85000.0,102200.0,103000.0,85000.0,Bach Hoa Xanh,21.2
+G0180,3,Sáp khử mùi X-Men For Boss Intense 80g,Cham Soc Ca Nhan,65000.0,93000.0,123000.0,65000.0,Bach Hoa Xanh,89.2
+G0189,3,Mì lẩu Thái Koreno chua cay ly 65g,Mi Pho Bun,9500.0,8500.0,8500.0,8500.0,WinMart,11.8
+G0191,3,Mì trộn Handy Hảo Hảo tôm chua cay tô 93g,Mi Pho Bun,7500.0,7800.0,9800.0,7500.0,Bach Hoa Xanh,30.7
+G0192,3,Mì Handy Hảo Hảo TomYum ly 67g,Mi Pho Bun,9300.0,8900.0,9800.0,8900.0,WinMart,10.1
+G0193,3,Mì trộn tương đen Koreno gói 78g,Mi Pho Bun,8300.0,8500.0,8800.0,8300.0,Bach Hoa Xanh,6.0
+G0194,3,Mì Doraemon hàu sữa phô mai ly 48g,Mi Pho Bun,11400.0,9900.0,11500.0,9900.0,WinMart,16.2
+G0195,3,Mì Doraemon hải sản chua ngọt ly mini 53g,Mi Pho Bun,11400.0,9900.0,11500.0,9900.0,WinMart,16.2
+G0199,3,Mì khô Samyang gà cay hoa hồng 140g,Mi Pho Bun,33000.0,33800.0,40000.0,33000.0,Bach Hoa Xanh,21.2
+G0204,3,Mì khô gà cay Samyang phô mai gói 140g,Mi Pho Bun,37500.0,36700.0,38000.0,36700.0,WinMart,3.5
+G0205,3,Mì Koreno vị bò cay gói 100g,Mi Pho Bun,13300.0,12000.0,13000.0,12000.0,WinMart,10.8
+G0206,3,Mì Vị Hương tôm chua cay gói 65g,Mi Pho Bun,3200.0,3300.0,3400.0,3200.0,Bach Hoa Xanh,6.2
+G0208,3,Mì trứng cao cấp Meizan gói 500g,Mi Pho Bun,14600.0,12000.0,14500.0,12000.0,WinMart,21.7
+G0210,3,Muối ớt Tây Ninh Dh Foods 120g,Gia Vi,18300.0,18500.0,10500.0,10500.0,KingFoodMart,76.2
+G0212,3,Nước giặt Surf nước hoa hương phấn 3.1kg,Do Dung Gia Dinh,98000.0,95000.0,95000.0,95000.0,WinMart,3.2
+G0213,3,Nước giặt OMO Matic hoa oải hương 2.1kg,Do Dung Gia Dinh,110000.0,215000.0,237000.0,110000.0,Bach Hoa Xanh,115.5
+G0214,3,Nước giặt Ariel hương sen nhài túi 3.7kg,Do Dung Gia Dinh,150000.0,185600.0,189000.0,150000.0,Bach Hoa Xanh,26.0
+G0216,3,Nước giặt xả MaxKleen hương hoa nắng 3.8kg,Do Dung Gia Dinh,98000.0,206200.0,210000.0,98000.0,Bach Hoa Xanh,114.3
+G0217,3,Nước giặt xả MaxKleen hương huyền diệu 3.8kg,Do Dung Gia Dinh,183000.0,206200.0,210000.0,183000.0,Bach Hoa Xanh,14.8
+G0218,3,Nước giặt OMO cửa trên tinh dầu thơm 2.8kg,Do Dung Gia Dinh,184000.0,143500.0,181000.0,143500.0,WinMart,28.2
+G0219,3,Nước giặt OMO Matic cửa trước bền màu 2.8kg,Do Dung Gia Dinh,184000.0,253400.0,181000.0,181000.0,KingFoodMart,40.0
+G0220,3,Nước lau sàn Sunlight chanh sả 2kg,Do Dung Gia Dinh,39000.0,37400.0,80000.0,37400.0,WinMart,113.9
+G0221,3,Nước lau sàn Gift bạc hà 1 lít,Do Dung Gia Dinh,34000.0,92200.0,33000.0,33000.0,KingFoodMart,179.4
+G0223,3,Nước chấm Nam Ngư Đệ Nhị 900ml,Gia Vi,25500.0,26500.0,26500.0,25500.0,Bach Hoa Xanh,3.9
+G0224,3,Nước mắm cá hồi Chinsu 500ml,Gia Vi,44000.0,50400.0,45400.0,44000.0,Bach Hoa Xanh,14.5
+G0225,3,Nước chấm Nam Ngư ớt tỏi Lý Sơn 300ml,Gia Vi,25000.0,36000.0,35000.0,25000.0,Bach Hoa Xanh,44.0
+G0226,3,Nước mắm cá cơm Thuận Phát 610ml,Gia Vi,49000.0,33000.0,64900.0,33000.0,WinMart,96.7
+G0228,3,Nước mắm Nam Ngư 900ml,Gia Vi,37500.0,52000.0,38000.0,37500.0,Bach Hoa Xanh,38.7
+G0231,3,Nước ngọt Pepsi Cola chai 1.5 lít,Do Uong,21000.0,21000.0,21000.0,21000.0,Bach Hoa Xanh,0.0
+G0233,3,Nước tăng lực Sting Gold 320ml,Do Uong,11000.0,12500.0,12000.0,11000.0,Bach Hoa Xanh,13.6
+G0234,3,Nước rửa chén Surf chanh sả 3 lít,Do Dung Gia Dinh,46500.0,27400.0,28000.0,27400.0,WinMart,69.7
+G0235,3,Nước rửa chén Lix trà xanh 3.13 lít,Do Dung Gia Dinh,21000.0,30000.0,30000.0,21000.0,Bach Hoa Xanh,42.9
+G0236,3,Nước rửa tay Lifebuoy chanh 444ml,Khac,34000.0,36400.0,59000.0,34000.0,Bach Hoa Xanh,73.5
+G0237,3,Nước rửa tay Lifebuoy bảo vệ vượt trội 394ml,Khac,34000.0,36400.0,59000.0,34000.0,Bach Hoa Xanh,73.5
+G0238,3,Nước rửa tay Lifebuoy matcha và nha đam 444ml,Khac,78000.0,77600.0,72000.0,72000.0,KingFoodMart,8.3
+G0240,3,Nước súc miệng Listerine trà xanh 750ml,Cham Soc Ca Nhan,82000.0,73700.0,187000.0,73700.0,WinMart,153.7
+G0243,3,Nước tăng lực Monster xoài 355ml,Do Uong,11300.0,19900.0,11000.0,11000.0,KingFoodMart,80.9
+G0247,3,Nước tương Tam Thái Tử Nhất Ca sánh đậm 500ml,Gia Vi,8800.0,20400.0,20500.0,8800.0,Bach Hoa Xanh,133.0
+G0248,3,Nước tương Chinsu nấm Shiitake 330ml,Gia Vi,18200.0,18200.0,18200.0,18200.0,Bach Hoa Xanh,0.0
+G0249,3,Nước tương Maggi đậm đặc 700ml,Gia Vi,19000.0,19500.0,19500.0,19000.0,Bach Hoa Xanh,2.6
+G0255,3,Phở Vifon vị bò 75g,Mi Pho Bun,9200.0,9200.0,9500.0,9200.0,Bach Hoa Xanh,3.3
+G0257,3,Phở bò trộn Đệ Nhất 84g,Mi Pho Bun,10600.0,10400.0,10500.0,10400.0,WinMart,1.9
+G0263,3,Rong biển giòn trộn gia vị O'food 30g,Do Kho,36500.0,36500.0,39000.0,36500.0,Bach Hoa Xanh,6.8
+G0265,3,Sáp thơm Glade hoa oải hương 180g,Khac,48000.0,54000.0,58000.0,48000.0,Bach Hoa Xanh,20.8
+G0267,3,Snack vị phô mai Cheddar Lay's 53g,Banh Keo,12000.0,22000.0,13000.0,12000.0,Bach Hoa Xanh,83.3
+G0268,3,Snack vị bò nướng Texas Lay's 53g,Banh Keo,12000.0,10900.0,28000.0,10900.0,WinMart,156.9
+G0269,3,Snack vị tự nhiên Lay's Stax 42g,Banh Keo,22000.0,35000.0,21000.0,21000.0,KingFoodMart,66.7
+G0270,3,Snack mực lăn muối ớt Poca 60g,Banh Keo,12000.0,10500.0,13000.0,10500.0,WinMart,23.8
+G0274,3,Snack socola vị hazelnut Oishi Pillows 85g,Banh Keo,12300.0,10700.0,12000.0,10700.0,WinMart,15.0
+G0276,3,Snack vị bò lúc lắc Poca 65g,Banh Keo,12000.0,10500.0,13000.0,10500.0,WinMart,23.8
+G0278,3,Snack vị phô mai Slide 90g,Banh Keo,34000.0,28400.0,28000.0,28000.0,KingFoodMart,21.4
+G0282,3,Socola trứng Kinder Joy cho bé trai 20g,Banh Keo,25000.0,24900.0,34000.0,24900.0,WinMart,36.5
+G0283,3,Socola trứng Kinder Joy cho bé gái 20g,Banh Keo,25000.0,24900.0,34000.0,24900.0,WinMart,36.5
+G0284,3,Sốt tiêu đen Dh Foods 200g,Gia Vi,21000.0,22600.0,25900.0,21000.0,Bach Hoa Xanh,23.3
+G0288,3,Phô mai sợi Paysan Breton Emmental 200g,Sua,48000.0,106000.0,56900.0,48000.0,Bach Hoa Xanh,120.8
+G0289,3,Sữa bắp Sài Gòn chai 300ml,Sua,16000.0,15800.0,16000.0,15800.0,WinMart,1.3
+G0290,3,Phô mai lát Zott Sandwich 200g (12 lát),Sua,66000.0,55600.0,67900.0,55600.0,WinMart,22.1
+G0291,3,Phô mai lát Zott Burger 200g (12 lát),Sua,66000.0,67000.0,67900.0,66000.0,Bach Hoa Xanh,2.9
+G0292,3,Kem đặc Ngôi sao Phương Nam xanh lá hộp 1.284kg,Sua,67500.0,70000.0,69900.0,67500.0,Bach Hoa Xanh,3.7
+G0293,3,Sữa đặc Ông Thọ đỏ tuýp 165g,Sua,19400.0,19000.0,21900.0,19000.0,WinMart,15.3
+G0295,3,Gel rửa mặt Simple sạch thoáng 150ml,Cham Soc Ca Nhan,117000.0,137500.0,132000.0,117000.0,Bach Hoa Xanh,17.5
+G0297,3,Sữa rửa mặt Senka dưỡng ẩm 120g,Cham Soc Ca Nhan,119000.0,137500.0,140000.0,119000.0,Bach Hoa Xanh,17.6
+G0300,3,Sữa tắm Lifebuoy bảo vệ vượt trội 343ml,Cham Soc Ca Nhan,66500.0,150800.0,134000.0,66500.0,Bach Hoa Xanh,126.8
+G0304,3,Tắm gội toàn thân cho bé Carrie Junior cherry 280ml,Khac,95000.0,189500.0,90000.0,90000.0,KingFoodMart,110.6
+G0306,3,Viên treo bồn cầu VIM chanh 50g,Do Dung Gia Dinh,25000.0,27500.0,28000.0,25000.0,Bach Hoa Xanh,12.0
+G0307,3,Tẩy nhà tắm Gift siêu sạch 900ml,Do Dung Gia Dinh,37000.0,35400.0,36000.0,35400.0,WinMart,4.5
+G0308,3,Bông tẩy trang vuông Kokimi 240 miếng,Cham Soc Ca Nhan,36000.0,31000.0,29500.0,29500.0,KingFoodMart,22.0
+G0310,3,Ức gà phi lê có da,Thit,30900.0,90320.0,45000.0,30900.0,Bach Hoa Xanh,192.3
+G0311,3,Ức gà có xương,Thit,12425.0,29520.0,18000.0,12425.0,Bach Hoa Xanh,137.6
+G0312,3,Đùi tỏi gà,Thit,48800.0,101520.0,54500.0,48800.0,Bach Hoa Xanh,108.0
+G0314,3,Giò sống,Thit,36900.0,31200.0,36500.0,31200.0,WinMart,18.3
+G0316,3,100 cái găng tay tự hủy sinh học STAHAUS size l,Khac,17000.0,25600.0,15000.0,15000.0,KingFoodMart,70.7
+G0317,3,Trà sữa trân châu đường đen Hillway hộp 232g,Ca Phe Tra,30500.0,61000.0,47000.0,30500.0,Bach Hoa Xanh,100.0
+G0319,3,Trà sữa matcha Cozy 3in1 170g,Ca Phe Tra,31000.0,52000.0,40000.0,31000.0,Bach Hoa Xanh,67.7
+G0320,3,Trà Cozy hương đào 50g,Ca Phe Tra,35000.0,34200.0,38000.0,34200.0,WinMart,11.1
+G0321,3,Trà Lipton Ice Tea đào 192g,Ca Phe Tra,35000.0,45900.0,42000.0,35000.0,Bach Hoa Xanh,31.1
+G0322,3,Trà Lipton Ice Tea chanh mật ong 16 gói x 12g,Ca Phe Tra,35000.0,45800.0,42000.0,35000.0,Bach Hoa Xanh,30.9
+G0323,3,Trà gừng Cozy HotGinger 200g,Ca Phe Tra,41000.0,46900.0,41000.0,41000.0,Bach Hoa Xanh,14.4
+G0324,3,Dưa lưới tròn ruột cam (1 trái),Trai Cay,53300.0,44720.0,88000.0,44720.0,WinMart,96.8
+G0325,3,Xoài cát chu,Trai Cay,41300.0,75000.0,75000.0,41300.0,Bach Hoa Xanh,81.6
+G0326,3,Trứng gà tươi hộp 10 quả,Trung,34000.0,29900.0,37500.0,29900.0,WinMart,25.4
+G0328,3,Tương ớt Chinsu 500g,Gia Vi,18000.0,18300.0,19000.0,18000.0,Bach Hoa Xanh,5.6
+G0329,3,Tương ớt Cholimex 830g,Gia Vi,10400.0,11300.0,11000.0,10400.0,Bach Hoa Xanh,8.7
+G0330,3,Tương ớt Nam Dương đặc biệt cay 400g,Gia Vi,18500.0,14700.0,12000.0,12000.0,KingFoodMart,54.2
+G0331,3,Xốt mayonnaise Ajinomoto 430g,Gia Vi,22500.0,24100.0,40000.0,22500.0,Bach Hoa Xanh,77.8
+G0333,3,Tương ớt Nam Dương 255g,Gia Vi,12000.0,8900.0,12000.0,8900.0,WinMart,34.8
+G0334,3,Tương cà Cholimex 270g,Gia Vi,11900.0,12000.0,11900.0,11900.0,Bach Hoa Xanh,0.8
+G0335,3,Tương cà Chinsu 250g,Gia Vi,18500.0,18300.0,34000.0,18300.0,WinMart,85.8
+G0336,3,Xốt mayonnaise Kewpie 130g,Gia Vi,24500.0,46100.0,25000.0,24500.0,Bach Hoa Xanh,88.2
+G0337,3,Xà bông Lifebuoy matcha khổ qua 90g,Khac,15500.0,15100.0,16500.0,15100.0,WinMart,9.3
+G0338,3,Xà bông Lifebuoy chăm sóc da 90g,Khac,15500.0,15100.0,16500.0,15100.0,WinMart,9.3
+G0341,3,Xúc xích dinh dưỡng thịt heo Ponnie gói 175g,Thuc Pham Che Bien,21500.0,22900.0,22000.0,21500.0,Bach Hoa Xanh,6.5
+G0342,3,Xúc xích xốt Spaghetti Heo Cao Bồi ly 51g,Thuc Pham Che Bien,12500.0,10800.0,11300.0,10800.0,WinMart,15.7
+G0343,3,Xúc xích lắc phô mai Heo Cao Bồi ly 42.2g,Thuc Pham Che Bien,12200.0,10800.0,11300.0,10800.0,WinMart,13.0
+G0345,3,Lạp xưởng tươi MEATDeli 280g,Thuc Pham Che Bien,51000.0,113700.0,69000.0,51000.0,Bach Hoa Xanh,122.9
+G0346,3,Chả sụn Hoa Doanh gói 200g,Thuc Pham Che Bien,36500.0,39900.0,45000.0,36500.0,Bach Hoa Xanh,23.3
+G0351,3,Giò lụa đặc biệt Vissan cây 500g,Thuc Pham Che Bien,119000.0,156600.0,123000.0,119000.0,Bach Hoa Xanh,31.6
+G0353,3,Ngũ cốc gạo lứt Xuân An 400g,Do Kho,69000.0,99000.0,85000.0,69000.0,Bach Hoa Xanh,43.5
+G0354,3,Băng ban ngày Diana Sensi Cool Fresh 23cm,Cham Soc Ca Nhan,25000.0,24100.0,21000.0,21000.0,KingFoodMart,19.0
+G0357,3,Băng hàng ngày Kotex siêu mềm 20 miếng,Cham Soc Ca Nhan,18600.0,33700.0,22000.0,18600.0,Bach Hoa Xanh,81.2
+G0358,3,Băng ban đêm Diana Super Night 35cm,Cham Soc Ca Nhan,20000.0,19800.0,22000.0,19800.0,WinMart,11.1
+G0380,3,Bánh xốp nhân phô mai Nabati hộp 120g,Banh Keo,6500.0,7800.0,16000.0,6500.0,Bach Hoa Xanh,146.2
+G0405,3,Thùng 24 lon cà phê sữa Highlands 235ml,Ca Phe Tra,15400.0,11600.0,9500.0,9500.0,KingFoodMart,62.1
+G0406,3,Cà phê rang xay Highlands truyền thống 200g,Ca Phe Tra,97000.0,97400.0,85000.0,85000.0,KingFoodMart,14.6
+G0424,3,Chả giò rế hải sản Cầu Tre gói 500g,Thuc Pham Che Bien,75000.0,61900.0,75000.0,61900.0,WinMart,21.2
+G0440,3,Dầu đậu nành Meizan 2 lít,Gia Vi,69500.0,42500.0,65000.0,42500.0,WinMart,63.5
+G0441,3,Dầu đậu nành Tường An 400ml,Gia Vi,37000.0,58600.0,65000.0,37000.0,Bach Hoa Xanh,75.7
+G0448,3,Xịt côn trùng Jumbo lavender 600ml,Do Dung Gia Dinh,69000.0,68700.0,69000.0,68700.0,WinMart,0.4
+G0454,3,Dao cạo râu 3 lưỡi Gillette Mach 3 Clean Shave,Khac,106500.0,240600.0,162000.0,106500.0,Bach Hoa Xanh,125.9
+G0481,3,Kẹo họng quất mật ong Orion 84g,Banh Keo,16500.0,16200.0,17000.0,16200.0,WinMart,4.9
+G0489,3,Kẹo dâu Alpenliebe 2Chew 73.5g,Banh Keo,15300.0,16100.0,8000.0,8000.0,KingFoodMart,101.2
+G0523,3,Nui xoắn cao cấp Meizan gói 300g,Mi Pho Bun,18000.0,18700.0,22300.0,18000.0,Bach Hoa Xanh,23.9
+G0529,3,Nước giặt Comfort hương thanh lịch 3.8kg,Do Dung Gia Dinh,185000.0,191500.0,129000.0,129000.0,KingFoodMart,48.4
+G0539,3,Nước súc miệng Listerine dâu tây 250ml,Cham Soc Ca Nhan,55000.0,54000.0,55000.0,54000.0,WinMart,1.9
+G0549,3,Trà xanh Không Độ chanh 455ml,Do Uong,11300.0,9800.0,12000.0,9800.0,WinMart,22.4
+G0587,3,Muối ớt chanh Dh Foods 200g,Gia Vi,20000.0,25800.0,20000.0,20000.0,Bach Hoa Xanh,29.0
+G0594,3,Kem rửa mặt Acnes ngừa mụn 100g,Cham Soc Ca Nhan,64000.0,59900.0,70000.0,59900.0,WinMart,16.9
+G0598,3,Sữa tắm Hazeline yến mạch dâu tằm 900g,Cham Soc Ca Nhan,87000.0,54000.0,108000.0,54000.0,WinMart,100.0
+G0634,3,Trà xanh Thái Nguyên cao cấp 200g,Ca Phe Tra,70000.0,84000.0,80000.0,70000.0,Bach Hoa Xanh,20.0
+G0647,3,Xúc xích tiệt trùng cay C.P cây 60g,Thuc Pham Che Bien,11500.0,10500.0,9000.0,9000.0,KingFoodMart,27.8
+G0656,3,Chả lụa quết thượng hạng Cầu Tre 500g,Thuc Pham Che Bien,89500.0,81300.0,135000.0,81300.0,WinMart,66.1
+G0906,3,Thùng 20 gói mì tương đen Bắc Kinh Ottogi 135g,Mi Pho Bun,8300.0,8500.0,14500.0,8300.0,Bach Hoa Xanh,74.7
+G0909,3,Thùng 24 gói mì gà cay phô mai SiuKay 131g,Mi Pho Bun,13200.0,13000.0,13300.0,13000.0,WinMart,2.3
+G0000,2,2 bàn chải đánh răng Colgate Cushion Clean,Cham Soc Ca Nhan,99000.0,99000.0,,99000.0,Bach Hoa Xanh,0.0
+G0009,2,Gói 5 cái bánh bông lan sợi thịt gà Orion C'est Bon,Banh Keo,20000.0,21300.0,,20000.0,Bach Hoa Xanh,6.5
+G0013,2,Bánh chocopie Orion Dark ca cao 180g,Banh Keo,34500.0,58200.0,,34500.0,Bach Hoa Xanh,68.7
+G0015,2,Bánh socola pie Lotte Chocolat 169.8g,Banh Keo,31500.0,29900.0,,29900.0,WinMart,5.4
+G0016,2,Bánh Oreo Cadbury socola 180g,Banh Keo,36500.0,49900.0,,36500.0,Bach Hoa Xanh,36.7
+G0020,2,Bánh que Lotte vị socola hộp 47g,Banh Keo,25000.0,14900.0,,14900.0,WinMart,67.8
+G0021,2,Bánh que đỏ Dorkbua vị tôm gói 50g,Banh Keo,7200.0,8200.0,,7200.0,Bach Hoa Xanh,13.9
+G0029,2,Bánh phồng rau củ Sa Giang gói 100g,Banh Keo,11500.0,10400.0,,10400.0,WinMart,10.6
+G0032,2,Bánh quế vị kem lá dứa Cosy gói 117.6g,Banh Keo,14500.0,15200.0,,14500.0,Bach Hoa Xanh,4.8
+G0035,2,Bánh quy cà phê Coffee Joy 142g,Banh Keo,20000.0,51300.0,,20000.0,Bach Hoa Xanh,156.5
+G0038,2,Bánh quy socola hạt điều Goody Chips 80g,Banh Keo,9800.0,10000.0,,9800.0,Bach Hoa Xanh,2.0
+G0041,2,Bánh cracker lúa mì AFC Dinh Dưỡng 8 cái,Banh Keo,30500.0,30500.0,,30500.0,Bach Hoa Xanh,0.0
+G0044,2,Bánh ngũ cốc Nestlé Milo Bar thanh 23.5g,Banh Keo,16000.0,15900.0,,15900.0,WinMart,0.6
+G0045,2,Bánh tráng siêu mỏng 21cm Tinh Nguyên gói 180g,Do Kho,18500.0,19900.0,,18500.0,Bach Hoa Xanh,7.6
+G0046,2,Bánh tráng 16cm Safoco gói 200g,Do Kho,16000.0,19900.0,,16000.0,Bach Hoa Xanh,24.4
+G0047,2,Bánh tráng ớt 22cm Tinh Nguyên gói 200g,Do Kho,19000.0,17500.0,,17500.0,WinMart,8.6
+G0048,2,Bánh kem xốp phô mai Tipo hộp 180g,Banh Keo,24000.0,29500.0,,24000.0,Bach Hoa Xanh,22.9
+G0049,2,Bánh xốp nhân phô mai Cal Cheese hộp 153g,Banh Keo,25500.0,28900.0,,25500.0,Bach Hoa Xanh,13.3
+G0051,2,Hộp 3 cái bao cao su Durex Invisible 52mm,Cham Soc Ca Nhan,94000.0,246500.0,,94000.0,Bach Hoa Xanh,162.2
+G0059,2,Bột sương sáo đen 3K gói 50g,Do Kho,17000.0,16400.0,,16400.0,WinMart,3.7
+G0062,2,Bột cà ri Vianco 10g,Gia Vi,5500.0,5000.0,,5000.0,WinMart,10.0
+G0065,2,Ngũ cốc VinaCafé B'fast 500g,Do Kho,67500.0,59000.0,,59000.0,WinMart,14.4
+G0066,2,Bút bi Thiên Long TL-08 xanh vỉ 3 cây,Khac,15000.0,16000.0,,15000.0,Bach Hoa Xanh,6.7
+G0067,2,Mực trứng Nhật Minh gói 500g,Hai San,157000.0,109200.0,,109200.0,WinMart,43.8
+G0068,2,Cá ngừ ngâm dầu Tuna Việt Nam 140g,Hai San,25000.0,25900.0,,25000.0,Bach Hoa Xanh,3.6
+G0069,2,Cá ngừ xốt cà chua Tuna Việt Nam 140g,Hai San,25000.0,25900.0,,25000.0,Bach Hoa Xanh,3.6
+G0070,2,Cà phê đen đá NesCafé Café Việt 240g,Ca Phe Tra,56000.0,77000.0,,56000.0,Bach Hoa Xanh,37.5
+G0073,2,Cà phê sữa Passiona Trung Nguyên 224g,Ca Phe Tra,86500.0,89900.0,,86500.0,Bach Hoa Xanh,3.9
+G0081,2,Chả cốm nếp thơm MEATDeli gói 200g,Hai San,50000.0,98000.0,,50000.0,Bach Hoa Xanh,96.0
+G0085,2,Snack đậu phộng vị cốt dừa Pinattsu Oishi 80g,Do Kho,12000.0,11000.0,,11000.0,WinMart,9.1
+G0090,2,Chả giò thịt đặc biệt La Cusina gói 400g,Thuc Pham Che Bien,49000.0,78200.0,,49000.0,Bach Hoa Xanh,59.6
+G0097,2,Bắp cải thảo,Rau Cu Qua,17500.0,24900.0,,17500.0,Bach Hoa Xanh,42.3
+G0098,2,Khoai lang Nhật,Rau Cu Qua,25900.0,44900.0,,25900.0,Bach Hoa Xanh,73.4
+G0100,2,Dầu thực vật Orchid 1 lít,Gia Vi,42000.0,43300.0,,42000.0,Bach Hoa Xanh,3.1
+G0101,2,Dầu mè hảo hạng Meizan 250ml,Gia Vi,59000.0,59400.0,,59000.0,Bach Hoa Xanh,0.7
+G0108,2,Dầu gội TRESemmé Keratin Smooth vào nếp suôn mượt 466ml,Cham Soc Ca Nhan,170000.0,226800.0,,170000.0,Bach Hoa Xanh,33.4
+G0110,2,Dầu gội Rejoice hoa hồng Jeju 630ml,Cham Soc Ca Nhan,114000.0,143000.0,,114000.0,Bach Hoa Xanh,25.4
+G0112,2,Dầu gội dược liệu Thái Dương 3 hương lá 500ml,Cham Soc Ca Nhan,52000.0,114900.0,,52000.0,Bach Hoa Xanh,121.0
+G0113,2,Dầu gội Tresemmé Salon Rebond giảm gãy rụng 621ml,Cham Soc Ca Nhan,231000.0,226800.0,,226800.0,WinMart,1.9
+G0120,2,Dầu gội Enchanteur Charming dưỡng tóc suôn mượt 650g,Cham Soc Ca Nhan,183000.0,180700.0,,180700.0,WinMart,1.3
+G0122,2,Dầu xả Tresemmé Keratin Smooth vào nếp suôn mượt 642ml,Cham Soc Ca Nhan,170000.0,178000.0,,170000.0,Bach Hoa Xanh,4.7
+G0124,2,Xịt muỗi Jumbo F7 Vape không mùi 600ml,Do Dung Gia Dinh,59000.0,68700.0,,59000.0,Bach Hoa Xanh,16.4
+G0129,2,Dung dịch vệ sinh Lactacyd Pro Sensitive 250ml,Cham Soc Ca Nhan,97000.0,70500.0,,70500.0,WinMart,37.6
+G0130,2,Dung dịch vệ sinh Dạ Hương dịu nhẹ 100ml,Cham Soc Ca Nhan,43000.0,50100.0,,43000.0,Bach Hoa Xanh,16.5
+G0133,2,Gia vị lẩu nấm Aji-Quick gói 44g,Gia Vi,5000.0,8300.0,,5000.0,Bach Hoa Xanh,66.0
+G0144,2,Kem đánh răng P/S muối hồng & hoa cúc 230g,Cham Soc Ca Nhan,35000.0,39900.0,,35000.0,Bach Hoa Xanh,14.0
+G0146,2,Kem đánh răng P/S than hoạt tính 230g,Cham Soc Ca Nhan,35000.0,39900.0,,35000.0,Bach Hoa Xanh,14.0
+G0147,2,Kem đánh răng dược liệu Ngọc Châu 100g,Cham Soc Ca Nhan,50000.0,72700.0,,50000.0,Bach Hoa Xanh,45.4
+G0152,2,Kem đánh răng Colgate Minions 80g,Khac,32141.0,34400.0,,32141.0,Bach Hoa Xanh,7.0
+G0154,2,Nước lau kính Gift trà xanh 540ml,Do Dung Gia Dinh,16000.0,27500.0,,16000.0,Bach Hoa Xanh,71.9
+G0157,2,Kẹo nổ Striking hương cola 15g,Banh Keo,19500.0,25000.0,,19500.0,Bach Hoa Xanh,28.2
+G0158,2,Kẹo mút trái cây Suku Suku 72g,Banh Keo,20000.0,19500.0,,19500.0,WinMart,2.6
+G0162,2,Kẹo dẻo Chupa Chups 5 Mix 90g,Banh Keo,12300.0,24400.0,,12300.0,Bach Hoa Xanh,98.4
+G0168,2,Kẹo dẻo Hải Hà Jelly Chip 175g,Banh Keo,18500.0,50200.0,,18500.0,Bach Hoa Xanh,171.4
+G0170,2,Kẹo dẻo Chupa Chups Panda Bears 90g,Banh Keo,23500.0,35500.0,,23500.0,Bach Hoa Xanh,51.1
+G0174,2,Khăn ướt em bé Bobby không mùi gói 100 miếng,Do Dung Gia Dinh,42000.0,37500.0,,37500.0,WinMart,12.0
+G0175,2,Khăn ướt có nắp KinKin không mùi gói 100 miếng,Do Dung Gia Dinh,27000.0,23900.0,,23900.0,WinMart,13.0
+G0176,2,Khăn tắm cotton Viet Hope 50x100cm,Khac,95000.0,97200.0,,95000.0,Bach Hoa Xanh,2.3
+G0177,2,Xịt khử mùi Nivea Men Black & White Invisible 150ml,Cham Soc Ca Nhan,99000.0,63900.0,,63900.0,WinMart,54.9
+G0179,2,Lăn khử mùi hương nước hoa Enchanteur Deluxe Charming 50ml,Cham Soc Ca Nhan,68000.0,108000.0,,68000.0,Bach Hoa Xanh,58.8
+G0181,2,Xịt ngăn mùi Nivea Pearl & Beauty ngọc trai đẹp quyến rũ 150,Cham Soc Ca Nhan,89000.0,106100.0,,89000.0,Bach Hoa Xanh,19.2
+G0182,2,Lăn ngăn mùi Nivea Men khô thoáng 50ml,Cham Soc Ca Nhan,76000.0,70700.0,,70700.0,WinMart,7.5
+G0183,2,Lăn khử mùi dưỡng trắng da Enchanteur White Charming 50ml,Cham Soc Ca Nhan,46000.0,90400.0,,46000.0,Bach Hoa Xanh,96.5
+G0184,2,Thùng 30 gói mì xào Hảo Hảo tôm chua ngọt 75g,Mi Pho Bun,119000.0,128000.0,,119000.0,Bach Hoa Xanh,7.6
+G0187,2,Thùng 24 ly mì Handy Hảo Hảo tôm chua cay 67g,Mi Pho Bun,208000.0,199000.0,,199000.0,WinMart,4.5
+G0190,2,Mì trộn BBQ Ottogi bò 75g,Mi Pho Bun,8800.0,9300.0,,8800.0,Bach Hoa Xanh,5.7
+G0197,2,Mì khô gà cay Samyang Carbonara gói 130g,Mi Pho Bun,39000.0,39100.0,,39000.0,Bach Hoa Xanh,0.3
+G0198,2,Thùng 24 ly mì chay Handy Hảo Hảo lẩu nấm 66g,Mi Pho Bun,205000.0,204000.0,,204000.0,WinMart,0.5
+G0203,2,Thùng 30 gói mì Doraemon bò cuộn phô mai 62g,Mi Pho Bun,122000.0,131500.0,,122000.0,Bach Hoa Xanh,7.8
+G0207,2,Nui rau củ xoắn Safoco gói 300g,Mi Pho Bun,21000.0,21400.0,,21000.0,Bach Hoa Xanh,1.9
+G0209,2,Muối chấm Hảo Hảo tôm chua cay 120g,Gia Vi,15600.0,15500.0,,15500.0,WinMart,0.6
+G0211,2,Nước cốt dừa organic Vietcoco lon 400ml,Gia Vi,28000.0,18000.0,,18000.0,WinMart,55.6
+G0215,2,Nước giặt xả MaxKleen hương thiên nhiên 2.2kg,Do Dung Gia Dinh,147000.0,147300.0,,147000.0,Bach Hoa Xanh,0.2
+G0222,2,Nước mắm Thanh Quốc 520ml,Gia Vi,69000.0,107000.0,,69000.0,Bach Hoa Xanh,55.1
+G0227,2,Nước mắm cá cơm Chinsu 720ml,Gia Vi,62000.0,84300.0,,62000.0,Bach Hoa Xanh,36.0
+G0244,2,Nước tăng lực Monster Ultra 355ml,Do Uong,26000.0,19900.0,,19900.0,WinMart,30.7
+G0251,2,Nước xịt vải Downy huyền bí 370ml,Do Dung Gia Dinh,82000.0,106600.0,,82000.0,Bach Hoa Xanh,30.0
+G0252,2,Nước xịt vải Downy đam mê 370ml,Do Dung Gia Dinh,82000.0,106600.0,,82000.0,Bach Hoa Xanh,30.0
+G0256,2,Phở trộn Đệ Nhất thập cẩm cay 82g,Mi Pho Bun,10600.0,10400.0,,10400.0,WinMart,1.9
+G0258,2,Kẹo thạch Zai Zai gói 320g (dạng thanh dài),Banh Keo,18500.0,16000.0,,16000.0,WinMart,15.6
+G0259,2,Rau lang,Rau Cu Qua,9900.0,6500.0,,6500.0,WinMart,52.3
+G0260,2,Xà lách búp mỡ,Rau Cu Qua,24000.0,19600.0,,19600.0,WinMart,22.4
+G0261,2,Rau húng quế,Rau Cu Qua,7500.0,6500.0,,6500.0,WinMart,15.4
+G0262,2,Rong biển trộn cơm rau củ Tohogenkai 50g,Do Kho,49000.0,51700.0,,49000.0,Bach Hoa Xanh,5.5
+G0264,2,Rong biển cuộn cơm Green World 9g,Do Kho,23000.0,43500.0,,23000.0,Bach Hoa Xanh,89.1
+G0266,2,Sáp thơm Glade chanh 180g,Khac,35000.0,54000.0,,35000.0,Bach Hoa Xanh,54.3
+G0271,2,Snack hải sản vị cay nồng Bento 22g,Banh Keo,29000.0,29500.0,,29000.0,Bach Hoa Xanh,1.7
+G0272,2,Snack vị bắp bơ Hàn Quốc Orion Masita 60g,Banh Keo,12000.0,11900.0,,11900.0,WinMart,0.8
+G0273,2,Snack tôm vị cay nồng Oishi,Banh Keo,12000.0,5400.0,,5400.0,WinMart,122.2
+G0275,2,Snack vị tảo biển Orion 56g,Banh Keo,12000.0,10900.0,,10900.0,WinMart,10.1
+G0277,2,Snack bắp phô mai Oishi 32g,Banh Keo,6000.0,5300.0,,5300.0,WinMart,13.2
+G0279,2,Snack vị thịt nướng Slide 90g,Banh Keo,34000.0,28400.0,,28400.0,WinMart,19.7
+G0280,2,Kẹo trứng socola sữa Play More 20g,Banh Keo,29000.0,28000.0,,28000.0,WinMart,3.6
+G0281,2,Socola Milo Choco bar thanh 30g,Banh Keo,16400.0,14000.0,,14000.0,WinMart,17.1
+G0285,2,Xốt salad Golden Farm 250ml,Gia Vi,48000.0,50800.0,,48000.0,Bach Hoa Xanh,5.8
+G0286,2,Lốc 4 hộp sữa lúa mạch ít đường Milo A2 180ml,Sua,23500.0,20900.0,,20900.0,WinMart,12.4
+G0287,2,Lốc 6 chai sữa chua Fristi cam 80ml,Sua,25000.0,22000.0,,22000.0,WinMart,13.6
+G0294,2,Sữa đặc Dutch Lady có đường lon 380g,Sua,34500.0,28500.0,,28500.0,WinMart,21.1
+G0296,2,Sữa rửa mặt cho da mụn Senka 100g,Cham Soc Ca Nhan,62500.0,112400.0,,62500.0,Bach Hoa Xanh,79.8
+G0298,2,Sữa rửa mặt Bioré sạch nhờn 100g,Cham Soc Ca Nhan,27500.0,62900.0,,27500.0,Bach Hoa Xanh,128.7
+G0299,2,Sữa tắm trắng da Gervenne dâu tây & lily hồng 900g,Cham Soc Ca Nhan,95000.0,116900.0,,95000.0,Bach Hoa Xanh,23.1
+G0302,2,Thùng 36 hộp sữa đậu nành Fami Canxi ít đường 200ml,Sua,4300.0,3700.0,,3700.0,WinMart,16.2
+G0303,2,Lốc 4 hộp sữa tươi ít đường Dalat Milk 180ml,Sua,8400.0,24200.0,,8400.0,Bach Hoa Xanh,188.1
+G0305,2,Viên treo bồn cầu VIM trà xanh chanh 50g,Do Dung Gia Dinh,25000.0,27500.0,,25000.0,Bach Hoa Xanh,10.0
+G0309,2,Bông tẩy trang Silcot 82 miếng,Cham Soc Ca Nhan,43500.0,49900.0,,43500.0,Bach Hoa Xanh,14.7
+G0315,2,Sa tế tôm Thuận Phát 85g,Gia Vi,11200.0,12100.0,,11200.0,Bach Hoa Xanh,8.0
+G0318,2,Trà Nestea vải hoa lài 144g,Ca Phe Tra,26000.0,30500.0,,26000.0,Bach Hoa Xanh,17.3
+G0327,2,Trứng gà ta hộp 6 quả (giao ngẫu nhiên thương hiệu),Trung,27000.0,63600.0,,27000.0,Bach Hoa Xanh,135.6
+G0332,2,Tương ớt cay đậm Knorr 450g,Gia Vi,28000.0,17300.0,,17300.0,WinMart,61.8
+G0340,2,Xúc xích ăn liền handy đức việt vị heo O'food 192g,Thuc Pham Che Bien,19000.0,11000.0,,11000.0,WinMart,72.7
+G0347,2,Xúc xích Romas Đức Việt 500g,Thuc Pham Che Bien,55500.0,49000.0,,49000.0,WinMart,13.3
+G0348,2,Xúc xích Chicagos Đức Việt 500g,Thuc Pham Che Bien,38500.0,52000.0,,38500.0,Bach Hoa Xanh,35.1
+G0349,2,Xúc xích bắp phô mai Đức Việt gói 250g,Thuc Pham Che Bien,43500.0,58000.0,,43500.0,Bach Hoa Xanh,33.3
+G0350,2,Giò lụa hảo hạng MEATDeli cây 300g,Thuc Pham Che Bien,52000.0,65300.0,,52000.0,Bach Hoa Xanh,25.6
+G0352,2,Ba rọi xông khói xắt lát Le Gourmet gói 200g,Thuc Pham Che Bien,69500.0,82200.0,,69500.0,Bach Hoa Xanh,18.3
+G0355,2,Băng hàng ngày Diana Sensi kháng khuẩn 15.5cm,Cham Soc Ca Nhan,18500.0,,18500.0,18500.0,Bach Hoa Xanh,0.0
+G0356,2,Băng vệ sinh Diana Mama 12 miếng,Cham Soc Ca Nhan,36500.0,,35000.0,35000.0,KingFoodMart,4.3
+G0359,2,Gói 6 cái bánh sandwich sốt bơ phô mai chà bông Orion C'est ,Banh Keo,36000.0,,36000.0,36000.0,Bach Hoa Xanh,0.0
+G0360,2,Bánh mì hoa cúc ngàn lớp Fe'sta Richy gói 120g,Banh Keo,25000.0,,25500.0,25000.0,Bach Hoa Xanh,2.0
+G0361,2,Bánh que Mix hương vị gà cay gói 60g,Banh Keo,16400.0,,18000.0,16400.0,Bach Hoa Xanh,9.8
+G0362,2,Bánh que Glico Pocky cookies & cream hộp 40g,Banh Keo,18500.0,,19500.0,18500.0,Bach Hoa Xanh,5.4
+G0363,2,Bánh que Lotte Toppo vani nhân socola hộp 40g,Banh Keo,18000.0,,19500.0,18000.0,Bach Hoa Xanh,8.3
+G0364,2,Bánh gạo vị khoai lang tím One One gói 166g,Banh Keo,25000.0,,34500.0,25000.0,Bach Hoa Xanh,38.0
+G0365,2,Bánh gạo nướng chà bông Orion An gói 145.6g,Banh Keo,37000.0,,38000.0,37000.0,Bach Hoa Xanh,2.7
+G0366,2,Bánh gạo rong biển Want Want vị cá ngừ gói 118g,Banh Keo,30000.0,,30000.0,30000.0,Bach Hoa Xanh,0.0
+G0367,2,Bánh Dorayaki chà bông xốt bơ Kido's Bakery gói 150g,Banh Keo,40500.0,,39500.0,39500.0,KingFoodMart,2.5
+G0368,2,Bánh mì chà bông xốt Singapore Kido's Bakery gói 55g,Banh Keo,15400.0,,16000.0,15400.0,Bach Hoa Xanh,3.9
+G0369,2,Bánh sữa chua Sandochi Bảo Minh 100g,Banh Keo,29500.0,,30000.0,29500.0,Bach Hoa Xanh,1.7
+G0370,2,Bánh mì sandwich lạt Otto gói 490g,Banh Keo,29000.0,,28900.0,28900.0,KingFoodMart,0.3
+G0371,2,Bánh quy kem dẻo Richy Kenju Nougat kem sữa 186g,Banh Keo,46000.0,,41000.0,41000.0,KingFoodMart,12.2
+G0372,2,Bánh quy kẹp kem phô mai Lexus 150g,Banh Keo,20000.0,,35000.0,20000.0,Bach Hoa Xanh,75.0
+G0373,2,Bánh quy socola Orion Miz 54g,Banh Keo,15400.0,,14000.0,14000.0,KingFoodMart,10.0
+G0374,2,Bánh trứng Tipo 250g,Banh Keo,22000.0,,22000.0,22000.0,Bach Hoa Xanh,0.0
+G0375,2,Bánh quy kem vani Cream-O 85g,Banh Keo,9300.0,,10000.0,9300.0,Bach Hoa Xanh,7.5
+G0376,2,Bánh cracker kem bơ Magic 300g,Banh Keo,27500.0,,36000.0,27500.0,Bach Hoa Xanh,30.9
+G0377,2,Bánh tráng Mikiri gói 105g,Do Kho,12300.0,,13300.0,12300.0,Bach Hoa Xanh,8.1
+G0378,2,Bánh xốp kem phô mai dâu Nabati 170g,Banh Keo,28000.0,,36500.0,28000.0,Bach Hoa Xanh,30.4
+G0379,2,Bánh xốp phủ kem socola Superstar hộp 150g,Banh Keo,26500.0,,27500.0,26500.0,Bach Hoa Xanh,3.8
+G0382,2,Bánh xốp KitKat phủ socola 17g,Banh Keo,9800.0,,12000.0,9800.0,Bach Hoa Xanh,22.4
+G0384,2,Thùng 24 lon nước táo lên men Somersby mâm xôi 330ml,Bia Ruou,21000.0,,22000.0,21000.0,Bach Hoa Xanh,4.8
+G0385,2,Thùng 24 lon bia Sài Gòn Chill 250ml,Bia Ruou,13000.0,,13000.0,13000.0,Bach Hoa Xanh,0.0
+G0386,2,Dầu hào Maggi bào ngư 350g,Sua,32000.0,,29900.0,29900.0,KingFoodMart,7.0
+G0387,2,Giấm gạo Ajinomoto 400ml,Sua,18000.0,,18500.0,18000.0,Bach Hoa Xanh,2.8
+G0388,2,Bột phô mai Ottogi 100g,Do Kho,30500.0,,30500.0,30500.0,Bach Hoa Xanh,0.0
+G0389,2,Bột bánh cuốn Tài Ký gói 400g,Do Kho,23000.0,,23000.0,23000.0,Bach Hoa Xanh,0.0
+G0390,2,Bột chiên giòn đỏ Tài Ký gói 150g,Do Kho,12000.0,,11000.0,11000.0,KingFoodMart,9.1
+G0391,2,Nghệ bột Vipep 35g,Gia Vi,10900.0,,10900.0,10900.0,Bach Hoa Xanh,0.0
+G0392,2,Hoa hồi Vipep 15g,Gia Vi,9600.0,,11000.0,9600.0,Bach Hoa Xanh,14.6
+G0393,2,Quế cây Vipep 20g,Gia Vi,10900.0,,11000.0,10900.0,Bach Hoa Xanh,0.9
+G0394,2,Bột giặt Lix sạch thơm 24h 5.5kg,Do Dung Gia Dinh,122000.0,,111000.0,111000.0,KingFoodMart,9.9
+G0395,2,Bột giặt nhiệt Aba sạch tinh tươm 770g,Do Dung Gia Dinh,37000.0,,20000.0,20000.0,KingFoodMart,85.0
+G0396,2,Bột giặt nhiệt Aba sạch tinh tươm 2.9kg,Do Dung Gia Dinh,126000.0,,126000.0,126000.0,Bach Hoa Xanh,0.0
+G0397,2,Bún rau củ Hapinut 255g,Mi Pho Bun,37000.0,,36000.0,36000.0,KingFoodMart,2.8
+G0398,2,Bún gạo khô Jimmy túi 250g,Mi Pho Bun,22000.0,,23500.0,22000.0,Bach Hoa Xanh,6.8
+G0399,2,Cá nục sốt cà nắp giật Lilly 155g,Hai San,14000.0,,14000.0,14000.0,Bach Hoa Xanh,0.0
+G0400,2,Cá nục xốt cà 3 Cô Gái 190g,Hai San,28000.0,,20000.0,20000.0,KingFoodMart,40.0
+G0401,2,Cà phê sữa NesCafé 3in1 đậm vị 320g,Ca Phe Tra,61000.0,,53000.0,53000.0,KingFoodMart,15.1
+G0402,2,Cà phê sữa Wake Up Café Sài Gòn 456g,Ca Phe Tra,61000.0,,55000.0,55000.0,KingFoodMart,10.9
+G0403,2,Cà phê sữa G7 3in1 800g,Ca Phe Tra,70000.0,,59500.0,59500.0,KingFoodMart,17.6
+G0404,2,Cà phê đen đá G7 2in1 240g,Ca Phe Tra,49000.0,,87000.0,49000.0,Bach Hoa Xanh,77.6
+G0407,2,Cá nục làm sạch,Hai San,38000.0,,39000.0,38000.0,Bach Hoa Xanh,2.6
+G0408,2,Ếch làm sạch,Hai San,46200.0,,55000.0,46200.0,Bach Hoa Xanh,19.0
+G0409,2,Cá sặc làm sạch,Hai San,36000.0,,31500.0,31500.0,KingFoodMart,14.3
+G0410,2,Mực nút làm sạch,Hai San,39000.0,,69000.0,39000.0,Bach Hoa Xanh,76.9
+G0411,2,Canh khoai mỡ tôm,Hai San,45000.0,,35000.0,35000.0,KingFoodMart,28.6
+G0413,2,Riêu tôm thịt,Hai San,39900.0,,42500.0,39900.0,Bach Hoa Xanh,6.5
+G0414,2,Chả basa viên bạch tuộc Nhất Tâm 200g,Hai San,30000.0,,17500.0,17500.0,KingFoodMart,71.4
+G0415,2,Cá viên cao cấp C.P gói 250g,Hai San,35000.0,,51000.0,35000.0,Bach Hoa Xanh,45.7
+G0416,2,Lẩu thả long cung Cầu Tre 300g,Hai San,39000.0,,55000.0,39000.0,Bach Hoa Xanh,41.0
+G0417,2,Hạt điều vị tỏi ớt Bà Tư Bình Phước gói 65g,Do Kho,38000.0,,45000.0,38000.0,Bach Hoa Xanh,18.4
+G0418,2,Hạt điều vỏ lụa Bà Tư Bình Phước hộp 160g,Do Kho,90000.0,,89000.0,89000.0,KingFoodMart,1.1
+G0419,2,Đậu phộng vị phô mai Poca Nutz gói 68g,Do Kho,12000.0,,12100.0,12000.0,Bach Hoa Xanh,0.8
+G0420,2,Khô heo vị cháy tỏi Posi gói 40g,Do Kho,30000.0,,27700.0,27700.0,KingFoodMart,8.3
+G0421,2,Chân gà Cung Đình Hey Yo gói 32g,Do Kho,11000.0,,12000.0,11000.0,Bach Hoa Xanh,9.1
+G0422,2,Nem rán Hà Nội hải sản đặc biệt Cầu Tre 300g,Thuc Pham Che Bien,62000.0,,62000.0,62000.0,Bach Hoa Xanh,0.0
+G0423,2,Nem rán Hà Nội thịt đặc biệt Cầu Tre 300g,Thuc Pham Che Bien,57000.0,,56000.0,56000.0,KingFoodMart,1.8
+G0425,2,Cháo tươi tôm rau ngót Cây Thị 240g,Thuc Pham Che Bien,20000.0,,25000.0,20000.0,Bach Hoa Xanh,25.0
+G0426,2,Cháo tươi thịt heo Cây Thị 240g,Thuc Pham Che Bien,20000.0,,20300.0,20000.0,Bach Hoa Xanh,1.5
+G0427,2,Cháo tươi lươn đậu xanh Cây Thị 240g,Thuc Pham Che Bien,23000.0,,24000.0,23000.0,Bach Hoa Xanh,4.3
+G0428,2,Cháo tươi cá hồi Cây Thị 240g,Thuc Pham Che Bien,26000.0,,25000.0,25000.0,KingFoodMart,4.0
+G0429,2,Cháo tươi cá lóc Cây Thị 240g,Thuc Pham Che Bien,13800.0,,25000.0,13800.0,Bach Hoa Xanh,81.2
+G0430,2,Cháo tươi thịt thăn bằm bí đỏ SG Food Baby 240g,Thuc Pham Che Bien,25000.0,,23000.0,23000.0,KingFoodMart,8.7
+G0431,2,Cháo tươi sườn non ngũ đậu SG Food 240g,Thuc Pham Che Bien,23000.0,,23000.0,23000.0,Bach Hoa Xanh,0.0
+G0432,2,Cà chua bi,Rau Cu Qua,32000.0,,20000.0,20000.0,KingFoodMart,60.0
+G0433,2,Bắp Mỹ tách hạt,Rau Cu Qua,16000.0,,15900.0,15900.0,KingFoodMart,0.6
+G0434,2,Đậu cove,Rau Cu Qua,20000.0,,22900.0,20000.0,Bach Hoa Xanh,14.5
+G0435,2,Hành tím,Rau Cu Qua,18000.0,,10900.0,10900.0,KingFoodMart,65.1
+G0436,2,Đậu rồng,Rau Cu Qua,15000.0,,28900.0,15000.0,Bach Hoa Xanh,92.7
+G0438,2,Tắc trái,Rau Cu Qua,6000.0,,7900.0,6000.0,Bach Hoa Xanh,31.7
+G0439,2,Khoai tây đông lạnh 500g,Rau Cu Qua,53000.0,,47000.0,47000.0,KingFoodMart,12.8
+G0442,2,Tắm gội 2 in 1 X-men Water thơm lâu sạch sâu 750g,Cham Soc Ca Nhan,136000.0,,235000.0,136000.0,Bach Hoa Xanh,72.8
+G0443,2,Dầu gội Selsun giảm gàu 250ml,Cham Soc Ca Nhan,32500.0,,83000.0,32500.0,Bach Hoa Xanh,155.4
+G0444,2,Dầu gội X-Men Water thơm lâu sạch sâu 750g,Cham Soc Ca Nhan,145000.0,,193000.0,145000.0,Bach Hoa Xanh,33.1
+G0445,2,Dầu gội Sunsilk tinh chất bưởi ngăn rụng tóc 631ml,Cham Soc Ca Nhan,124000.0,,115000.0,115000.0,KingFoodMart,7.8
+G0446,2,Dầu gội X-Men For Boss Intense 180g,Cham Soc Ca Nhan,84000.0,,232000.0,84000.0,Bach Hoa Xanh,176.2
+G0447,2,Dầu xả Rejoice siêu mềm mượt 300ml,Cham Soc Ca Nhan,95000.0,,95000.0,95000.0,Bach Hoa Xanh,0.0
+G0449,2,Đậu hũ chiên Vị Nguyên hộp 300g,Do Kho,17100.0,,9000.0,9000.0,KingFoodMart,90.0
+G0450,2,Đậu hũ ta Vị Nguyên hộp 280g,Do Kho,12700.0,,14000.0,12700.0,Bach Hoa Xanh,10.2
+G0451,2,Oliu đen tách hạt La Pedriza hũ 340g,Do Kho,72000.0,,79000.0,72000.0,Bach Hoa Xanh,9.7
+G0452,2,Oliu xanh tách hạt La Pedriza hũ 340g,Do Kho,68000.0,,68000.0,68000.0,Bach Hoa Xanh,0.0
+G0453,2,Bánh thuyền hạt dinh dưỡng FnV gói 60g,Thuc Pham Che Bien,36000.0,,42000.0,36000.0,Bach Hoa Xanh,16.7
+G0455,2,Đường lỏng Biên Hòa 700ml,Gia Vi,17500.0,,18000.0,17500.0,Bach Hoa Xanh,2.9
+G0456,2,Gạo thơm Vua Gạo ST25+ túi 5kg,Do Kho,139000.0,,79000.0,79000.0,KingFoodMart,75.9
+G0457,2,Gạo thơm A An ST25+ túi 5kg,Do Kho,139000.0,,125000.0,125000.0,KingFoodMart,11.2
+G0458,2,Gạo lứt tím Vinh Hiển túi 1kg,Do Kho,48000.0,,74000.0,48000.0,Bach Hoa Xanh,54.2
+G0459,2,Gạo thơm Vua Gạo Làng Ta túi 2kg,Do Kho,48500.0,,125000.0,48500.0,Bach Hoa Xanh,157.7
+G0460,2,Kho quẹt Nam Ngư 200g,Gia Vi,36000.0,,36000.0,36000.0,Bach Hoa Xanh,0.0
+G0461,2,Sốt spaghetti O'food Bolognese thịt bằm 120g,Gia Vi,31000.0,,84000.0,31000.0,Bach Hoa Xanh,171.0
+G0462,2,Sốt sườn xào chua ngọt Ông Chà Và 90g,Gia Vi,10900.0,,10800.0,10800.0,KingFoodMart,0.9
+G0463,2,Cốt nấu bún bò Huế Ông Chà Và 90g,Gia Vi,14900.0,,12900.0,12900.0,KingFoodMart,15.5
+G0464,2,Nước dùng vị nấm SG Food 180g,Gia Vi,9100.0,,21700.0,9100.0,Bach Hoa Xanh,138.5
+G0465,2,Xốt nấu bún bò Cholimex 90g,Gia Vi,10500.0,,11000.0,10500.0,Bach Hoa Xanh,4.8
+G0466,2,Hạt nêm thịt thăn Knorr 900g,Gia Vi,18100.0,,18300.0,18100.0,Bach Hoa Xanh,1.1
+G0467,2,"Hạt nêm Meizan thịt, xương ống 1kg",Gia Vi,72000.0,,29900.0,29900.0,KingFoodMart,140.8
+G0468,2,Hủ tiếu Mỹ Tho Chin-su hủ tiếu story hải sản 77g,Mi Pho Bun,10300.0,,10000.0,10000.0,KingFoodMart,3.0
+G0469,2,Bánh đa cua Vifon 60g,Mi Pho Bun,8400.0,,8500.0,8400.0,Bach Hoa Xanh,1.2
+G0470,2,Hủ tiếu bò kho Nhịp Sống gói 75g,Mi Pho Bun,10300.0,,10200.0,10200.0,KingFoodMart,1.0
+G0471,2,Sữa chống nắng Sunplay Skin Aqua dưỡng trắng 25g,Cham Soc Ca Nhan,132000.0,,125000.0,125000.0,KingFoodMart,5.6
+G0472,2,Kem đánh răng Colgate Total Clean Mint 150g,Cham Soc Ca Nhan,56588.0,,47000.0,47000.0,KingFoodMart,20.4
+G0473,2,Kem đánh răng Colgate Optic White Purple 100g,Cham Soc Ca Nhan,35496.0,,60000.0,35496.0,Bach Hoa Xanh,69.0
+G0474,2,Kem đánh răng P/S thảo dược 150g,Cham Soc Ca Nhan,46000.0,,51000.0,46000.0,Bach Hoa Xanh,10.9
+G0475,2,Kem đánh răng Closeup White Now tinh thể Blue Sapphire 100g,Cham Soc Ca Nhan,69000.0,,51000.0,51000.0,KingFoodMart,35.3
+G0476,2,Kem đánh răng Closeup tinh thể băng tuyết 230g,Cham Soc Ca Nhan,40000.0,,54000.0,40000.0,Bach Hoa Xanh,35.0
+G0477,2,Nước lau đa năng Sunlight chanh sả 500ml,Do Dung Gia Dinh,28500.0,,34000.0,28500.0,Bach Hoa Xanh,19.3
+G0478,2,Gel vuốt tóc giữ nếp lâu Romano Classic 150g,Cham Soc Ca Nhan,44000.0,,54000.0,44000.0,Bach Hoa Xanh,22.7
+G0479,2,Kẹo nổ Striking hương việt quất 15g,Banh Keo,19500.0,,24000.0,19500.0,Bach Hoa Xanh,23.1
+G0480,2,Kẹo Mentos cầu vồng trái cây 120g,Banh Keo,18500.0,,18500.0,18500.0,Bach Hoa Xanh,0.0
+G0482,2,Kẹo ngậm peppermint Mentos 35g,Banh Keo,36000.0,,39000.0,36000.0,Bach Hoa Xanh,8.3
+G0483,2,Kẹo Golia syrô thảo dược 108.9g,Banh Keo,17500.0,,17000.0,17000.0,KingFoodMart,2.9
+G0484,2,Kẹo dẻo trái cây lột vỏ Pati 63g,Banh Keo,26000.0,,29000.0,26000.0,Bach Hoa Xanh,11.5
+G0485,2,Kẹo dẻo trái cây Play More 64g,Banh Keo,30000.0,,20500.0,20500.0,KingFoodMart,46.3
+G0486,2,Kẹo dẻo hạt đậu YLF Food Minions Wobblerz 10g,Banh Keo,35000.0,,37000.0,35000.0,Bach Hoa Xanh,5.7
+G0487,2,Kẹo dẻo 3d xoài lột vỏ Amos 65g,Banh Keo,28000.0,,30000.0,28000.0,Bach Hoa Xanh,7.1
+G0488,2,Kẹo dẻo sữa chua Play More 64g,Banh Keo,32000.0,,35000.0,32000.0,Bach Hoa Xanh,9.4
+G0490,2,Kẹo bò sữa Jack n Jill Lush 140g,Banh Keo,19500.0,,20000.0,19500.0,Bach Hoa Xanh,2.6
+G0491,2,Khăn giấy Puri 2 lớp 180 tờ,Do Dung Gia Dinh,15000.0,,19100.0,15000.0,Bach Hoa Xanh,27.3
+G0492,2,Lăn khử mùi Dove Serum Collagen 45ml,Cham Soc Ca Nhan,73500.0,,97000.0,73500.0,Bach Hoa Xanh,32.0
+G0493,2,Lăn khử mùi X-Men Wood Sport thơm lâu 50ml,Cham Soc Ca Nhan,72000.0,,72000.0,72000.0,Bach Hoa Xanh,0.0
+G0494,2,200 túi đựng thực phẩm 20 x 30 cm,Do Dung Gia Dinh,27000.0,,19000.0,19000.0,KingFoodMart,42.1
+G0495,2,Giấy chống dính Moriitalia,Do Dung Gia Dinh,28000.0,,26000.0,26000.0,KingFoodMart,7.7
+G0496,2,Thùng 24 gói mì Koreno bò cay 100g,Mi Pho Bun,212000.0,,288000.0,212000.0,Bach Hoa Xanh,35.8
+G0498,2,Mì trộn Miliket vị chua cay chanh 117g,Mi Pho Bun,13500.0,,12000.0,12000.0,KingFoodMart,12.5
+G0499,2,Mì trộn Miliket vị Carbonara 117g,Mi Pho Bun,13500.0,,12000.0,12000.0,KingFoodMart,12.5
+G0500,2,Mì Sempio vị truyền thống Hàn Quốc gói 110g,Mi Pho Bun,35000.0,,35000.0,35000.0,Bach Hoa Xanh,0.0
+G0501,2,Mì trộn Vifon Nhất Vị gà cay phô mai gói 80g,Mi Pho Bun,8500.0,,9500.0,8500.0,Bach Hoa Xanh,11.8
+G0502,2,Mì hải sản Nongshim Neoguri Ramyun gói 120g,Mi Pho Bun,26000.0,,29000.0,26000.0,Bach Hoa Xanh,11.5
+G0503,2,Mì hải sản SiuKay tia chớp tô 96g,Mi Pho Bun,15500.0,,16000.0,15500.0,Bach Hoa Xanh,3.2
+G0504,2,Mì xào khô Nongshim Shin Ramyun gói 131g,Mi Pho Bun,20000.0,,24000.0,20000.0,Bach Hoa Xanh,20.0
+G0505,2,Thùng 12 ly mì Doraemon hàu sữa phô mai 48g,Mi Pho Bun,123000.0,,130000.0,123000.0,Bach Hoa Xanh,5.7
+G0506,2,Mì trộn Omachi xốt tôm phô mai trứng muối hộp 105g,Mi Pho Bun,18100.0,,18000.0,18000.0,KingFoodMart,0.6
+G0507,2,Mì Jin Ramen không cay Ottogi gói 120g,Mi Pho Bun,13300.0,,14700.0,13300.0,Bach Hoa Xanh,10.5
+G0508,2,Mì Yeul cay Ottogi gói 120g,Mi Pho Bun,11000.0,,14000.0,11000.0,Bach Hoa Xanh,27.3
+G0509,2,Mì chay Handy Hảo Hảo lẩu nấm ly 66g,Mi Pho Bun,9800.0,,9800.0,9800.0,Bach Hoa Xanh,0.0
+G0510,2,Thùng 30 gói mì Mama hương tôm sốt kem Tom Yum 55g,Mi Pho Bun,225000.0,,249000.0,225000.0,Bach Hoa Xanh,10.7
+G0511,2,Thùng 30 gói mì Mama tôm Tom Yum 55g,Mi Pho Bun,225000.0,,249000.0,225000.0,Bach Hoa Xanh,10.7
+G0512,2,Thùng 30 gói mì sa tế Miliket giấy vàng 75g,Mi Pho Bun,119000.0,,126000.0,119000.0,Bach Hoa Xanh,5.9
+G0513,2,Mì khoai tây Omachi xốt bò hầm ly 114g,Mi Pho Bun,17500.0,,18500.0,17500.0,Bach Hoa Xanh,5.7
+G0514,2,Mì khoai tây Omachi Special bò hầm xốt vang gói 92g,Mi Pho Bun,9700.0,,9900.0,9700.0,Bach Hoa Xanh,2.1
+G0515,2,Mì 3 Miền Gold tôm chua cay gói 75g,Mi Pho Bun,5100.0,,3600.0,3600.0,KingFoodMart,41.7
+G0516,2,Mì Mama tôm sốt kem Tom Yum gói 55g,Mi Pho Bun,8300.0,,8700.0,8300.0,Bach Hoa Xanh,4.8
+G0517,2,Thùng 30 gói mì Hai Tôm Miliket hải sản 75g,Mi Pho Bun,155000.0,,180000.0,155000.0,Bach Hoa Xanh,16.1
+G0518,2,Thùng 30 gói mì gà sợi phở Gấu Đỏ 63g,Mi Pho Bun,3500.0,,3600.0,3500.0,Bach Hoa Xanh,2.9
+G0519,2,Muối tiêu lá chanh Dh Foods 55g,Gia Vi,13000.0,,12500.0,12500.0,KingFoodMart,4.0
+G0520,2,Nấm kim châm Hàn Quốc,Rau Cu Qua,11920.0,,14900.0,11920.0,Bach Hoa Xanh,25.0
+G0521,2,Nấm đùi gà baby HQ,Rau Cu Qua,26400.0,,24900.0,24900.0,KingFoodMart,6.0
+G0522,2,Nui rau củ ống dài Nuffam gói 350g,Mi Pho Bun,21000.0,,26600.0,21000.0,Bach Hoa Xanh,26.7
+G0524,2,Nước gạo rang Woongjin 1.5 lít,Do Uong,61000.0,,67000.0,61000.0,Bach Hoa Xanh,9.8
+G0525,2,Nước giặt OMO cửa trên sạch thơm vượt trội túi 1.9kg,Do Dung Gia Dinh,85000.0,,135000.0,85000.0,Bach Hoa Xanh,58.8
+G0526,2,Nước giặt Lix Matic nước hoa 3.2kg,Do Dung Gia Dinh,88000.0,,91000.0,88000.0,Bach Hoa Xanh,3.4
+G0527,2,Nước giặt Lix sạch thơm nắng hạ 3.2kg,Do Dung Gia Dinh,105000.0,,109000.0,105000.0,Bach Hoa Xanh,3.8
+G0528,2,Nước giặt Lix sạch thơm ngàn hoa 3.2kg,Do Dung Gia Dinh,105000.0,,119000.0,105000.0,Bach Hoa Xanh,13.3
+G0530,2,Nước giặt Comfort hương thời thượng 3.8kg,Do Dung Gia Dinh,185000.0,,129000.0,129000.0,KingFoodMart,43.4
+G0531,2,Nước mắm Nam Ngư cá cơm tươi 500ml,Gia Vi,56000.0,,29900.0,29900.0,KingFoodMart,87.3
+G0532,2,Nước mắm nhĩ Hưng Thịnh 750ml,Gia Vi,63500.0,,32500.0,32500.0,KingFoodMart,95.4
+G0533,2,Thùng 24 lon nước ngọt Pepsi không calo vị chanh 320ml,Do Uong,10900.0,,21000.0,10900.0,Bach Hoa Xanh,92.7
+G0534,2,Nước ngọt Coca Cola Zero chai 1.5 lít,Do Uong,21000.0,,21000.0,21000.0,Bach Hoa Xanh,0.0
+G0535,2,Nước ngọt Fanta xá xị chai 1.5 lít,Do Uong,21000.0,,21000.0,21000.0,Bach Hoa Xanh,0.0
+G0537,2,Thùng 24 chai nước ngọt Sprite chanh 390ml,Do Uong,9800.0,,8000.0,8000.0,KingFoodMart,22.5
+G0538,2,Nước rửa chén Blue đậu xanh 2.1 lít,Do Dung Gia Dinh,29000.0,,76500.0,29000.0,Bach Hoa Xanh,163.8
+G0540,2,Thùng 24 chai nước khoáng La Vie vị dịu nhẹ 500ml,Do Uong,5400.0,,6000.0,5400.0,Bach Hoa Xanh,11.1
+G0541,2,Thùng 4 bình nước khoáng La Vie 5 lít,Do Uong,11500.0,,12000.0,11500.0,Bach Hoa Xanh,4.3
+G0542,2,Nước i-on kiềm Ocany 500ml,Do Uong,5500.0,,7000.0,5500.0,Bach Hoa Xanh,27.3
+G0543,2,Nước tăng lực Warrior hương nho 320ml,Do Uong,11400.0,,12000.0,11400.0,Bach Hoa Xanh,5.3
+G0544,2,Nước tăng lực Warrior nho 330ml,Do Uong,10600.0,,12000.0,10600.0,Bach Hoa Xanh,13.2
+G0545,2,Nước tẩy vải màu On1 tropical blossom 784ml,Do Dung Gia Dinh,37000.0,,45000.0,37000.0,Bach Hoa Xanh,21.6
+G0546,2,Thùng 24 chai trà Fuze Tea chanh sả 450ml,Do Uong,10300.0,,20000.0,10300.0,Bach Hoa Xanh,94.2
+G0550,2,Nước tương Maggi thanh dịu 300ml,Gia Vi,15500.0,,29800.0,15500.0,Bach Hoa Xanh,92.3
+G0551,2,Nước xả Downy lan tiên & trà trắng 2.3 lít,Do Dung Gia Dinh,155000.0,,194000.0,155000.0,Bach Hoa Xanh,25.2
+G0552,2,Hộp 6 hũ yến đông trùng hạ thảo Red Nest 420ml,Do Uong,249000.0,,397000.0,249000.0,Bach Hoa Xanh,59.4
+G0554,2,Nước yến sào collagen Green Bird 185ml,Do Uong,26000.0,,31000.0,26000.0,Bach Hoa Xanh,19.2
+G0555,2,Tổ yến chưng đường phèn Win'snest 70ml,Do Uong,30500.0,,45000.0,30500.0,Bach Hoa Xanh,47.5
+G0556,2,Thùng 30 gói phở bò Cung Đình Hà Nội 68g,Mi Pho Bun,9800.0,,10000.0,9800.0,Bach Hoa Xanh,2.0
+G0557,2,Thạch pudding mì ly Play More ly 136g,Banh Keo,49000.0,,52000.0,49000.0,Bach Hoa Xanh,6.1
+G0558,2,Rau muống hạt,Rau Cu Qua,9900.0,,15900.0,9900.0,Bach Hoa Xanh,60.6
+G0559,2,Xà lách thủy tinh thủy canh,Rau Cu Qua,16000.0,,15000.0,15000.0,KingFoodMart,6.7
+G0560,2,Rong biển rắc cơm Okenki BBQ Olive gói 43g,Do Kho,39000.0,,39000.0,39000.0,Bach Hoa Xanh,0.0
+G0561,2,Lá kim cuộn cơm O'food 10g,Do Kho,27000.0,,27500.0,27000.0,Bach Hoa Xanh,1.9
+G0562,2,Rong biển nấu canh Miwon 50g,Do Kho,49000.0,,26500.0,26500.0,KingFoodMart,84.9
+G0563,2,Rượu soju Heejin vị đào 12% chai 360ml,Bia Ruou,45000.0,,71000.0,45000.0,Bach Hoa Xanh,57.8
+G0564,2,Rượu soju Heejin vị dâu 12% chai 360ml,Bia Ruou,45000.0,,71000.0,45000.0,Bach Hoa Xanh,57.8
+G0565,2,Rượu soju Chumchurum Yogurt sữa chua chai 360ml,Bia Ruou,74000.0,,72000.0,72000.0,KingFoodMart,2.8
+G0566,2,Rượu mơ Haruka lọ 180ml,Bia Ruou,58500.0,,64000.0,58500.0,Bach Hoa Xanh,9.4
+G0567,2,Rượu soju Good Day 16.9 độ 360ml,Bia Ruou,45000.0,,63000.0,45000.0,Bach Hoa Xanh,40.0
+G0568,2,Rượu soju Chumchurum việt quất chai 360ml,Bia Ruou,73000.0,,72000.0,72000.0,KingFoodMart,1.4
+G0569,2,Rượu soju Jinro mận chai 360ml,Bia Ruou,60000.0,,71000.0,60000.0,Bach Hoa Xanh,18.3
+G0570,2,Rượu soju Good Day việt quất chai 360ml,Bia Ruou,45000.0,,63000.0,45000.0,Bach Hoa Xanh,40.0
+G0571,2,Sáp thơm Ambi Pur hương Downy huyền bí 180g,Khac,69500.0,,69000.0,69000.0,KingFoodMart,0.7
+G0572,2,Túi thơm Sunflower hoa nhài 30g,Khac,19000.0,,22000.0,19000.0,Bach Hoa Xanh,15.8
+G0573,2,Túi thơm Sunflower hương biển 30g,Khac,19000.0,,22000.0,19000.0,Bach Hoa Xanh,15.8
+G0574,2,Túi thơm Sunflower hoa oải hương 30g,Khac,19000.0,,22000.0,19000.0,Bach Hoa Xanh,15.8
+G0575,2,Kẹo gum cuộn Lotte Doraemon cam 56g,Banh Keo,35000.0,,36000.0,35000.0,Bach Hoa Xanh,2.9
+G0576,2,Kẹo gum cuộn Lotte Doraemon dâu 56g,Banh Keo,35000.0,,36000.0,35000.0,Bach Hoa Xanh,2.9
+G0577,2,Kẹo gum Lotte Doraemon cam 3g,Banh Keo,36000.0,,34500.0,34500.0,KingFoodMart,4.3
+G0578,2,Snack vị kim chi O'Star 53g,Banh Keo,12000.0,,29000.0,12000.0,Bach Hoa Xanh,141.7
+G0579,2,Snack bắp vị phô mai cay Koikeya Karamucho 60g,Banh Keo,12000.0,,12000.0,12000.0,Bach Hoa Xanh,0.0
+G0580,2,Bánh snack vị phô mai Nabati 80g,Banh Keo,24500.0,,25500.0,24500.0,Bach Hoa Xanh,4.1
+G0581,2,Snack vị bò Wagyu Lay's Max 42g,Banh Keo,12000.0,,12000.0,12000.0,Bach Hoa Xanh,0.0
+G0582,2,Snack mực rong biển Talaethong 100g,Banh Keo,31000.0,,31000.0,31000.0,Bach Hoa Xanh,0.0
+G0583,2,Snack mì gà Enaak 30g,Banh Keo,6200.0,,8000.0,6200.0,Bach Hoa Xanh,29.0
+G0584,2,Kẹo socola đen hạnh nhân Snickers 40g,Banh Keo,27000.0,,31000.0,27000.0,Bach Hoa Xanh,14.8
+G0585,2,Kẹo socola sữa M&M's gói 40g,Banh Keo,20500.0,,26000.0,20500.0,Bach Hoa Xanh,26.8
+G0586,2,Xốt thái sả tắc Dh Foods 200g,Gia Vi,22000.0,,22000.0,22000.0,Bach Hoa Xanh,0.0
+G0588,2,Mắm ruốc Huế Sông Hương 200g,Gia Vi,32000.0,,34000.0,32000.0,Bach Hoa Xanh,6.2
+G0589,2,Mắm tôm Bắc Sông Hương 200g,Gia Vi,21000.0,,22500.0,21000.0,Bach Hoa Xanh,7.1
+G0590,2,Sữa chua tự nhiên Lothamilk chai 250ml,Sua,18800.0,,44900.0,18800.0,Bach Hoa Xanh,138.8
+G0591,2,Phô mai mozzarella bào Bottega Zelachi gói 200g,Sua,88500.0,,92900.0,88500.0,Bach Hoa Xanh,5.0
+G0592,2,Sữa chua có đường Lothamilk chai 880ml,Sua,33000.0,,44000.0,33000.0,Bach Hoa Xanh,33.3
+G0593,2,Sữa đặc Ông Thọ nhãn xanh hộp 380g,Sua,27000.0,,27900.0,27000.0,Bach Hoa Xanh,3.3
+G0595,2,Sữa tắm Lifebuoy Cica và muối hồng 784ml,Cham Soc Ca Nhan,176000.0,,165000.0,165000.0,KingFoodMart,6.7
+G0596,2,[Chai 800g + túi 900g] Bộ sữa tắm Hazeline yến mạch dâu tằm,Cham Soc Ca Nhan,140000.0,,98000.0,98000.0,KingFoodMart,42.9
+G0597,2,Sữa tắm Hazeline matcha lựu đỏ 900g,Cham Soc Ca Nhan,87000.0,,102000.0,87000.0,Bach Hoa Xanh,17.2
+G0599,2,(Blindbox) Sữa tắm nâng tông Hazeline sữa chua hương đào 667,Cham Soc Ca Nhan,114000.0,,86000.0,86000.0,KingFoodMart,32.6
+G0600,2,Sữa tắm Lux Botanicals hoa thiên điểu 562ml,Cham Soc Ca Nhan,78500.0,,157000.0,78500.0,Bach Hoa Xanh,100.0
+G0602,2,Thùng 48 hộp sữa tươi ít đường TH true MILK 180ml,Sua,9200.0,,9900.0,9200.0,Bach Hoa Xanh,7.6
+G0603,2,Thùng 48 hộp sữa tươi Nutimilk tươi sạch có đường 180ml,Sua,34000.0,,33900.0,33900.0,KingFoodMart,0.3
+G0604,2,Sữa tươi Vinamilk 100% không đường 220ml,Sua,8700.0,,8900.0,8700.0,Bach Hoa Xanh,2.3
+G0605,2,Sữa thanh trùng Lothamilk có đường chai 880ml,Sua,28000.0,,16900.0,16900.0,KingFoodMart,65.7
+G0606,2,Tẩy nhà tắm Duck siêu tẩy 900ml,Do Dung Gia Dinh,30500.0,,38000.0,30500.0,Bach Hoa Xanh,24.6
+G0607,2,Đùi gà góc tư,Thit,28500.0,,39900.0,28500.0,Bach Hoa Xanh,40.0
+G0608,2,Cánh tỏi gà,Thit,34200.0,,29700.0,29700.0,KingFoodMart,15.2
+G0609,2,Chân gà rút xương Ngọc Tú 250g,Thit,51900.0,,52000.0,51900.0,Bach Hoa Xanh,0.2
+G0610,2,Thịt đùi heo C.P,Thit,34500.0,,59500.0,34500.0,Bach Hoa Xanh,72.5
+G0611,2,Sườn non heo,Thit,47700.0,,134000.0,47700.0,Bach Hoa Xanh,180.9
+G0612,2,Pate gan Hạ Long hộp 170g,Thit,24000.0,,29000.0,24000.0,Bach Hoa Xanh,20.8
+G0613,2,Pate thịt cột đèn Hải Phòng Hạ Long hộp 150g,Thit,24000.0,,29000.0,24000.0,Bach Hoa Xanh,20.8
+G0614,2,Bánh bao cadé Thọ Phát 240g,Thuc Pham Che Bien,23000.0,,24000.0,23000.0,Bach Hoa Xanh,4.3
+G0615,2,Gà chiên giòn Karaage C.P 300g,Thuc Pham Che Bien,61000.0,,51500.0,51500.0,KingFoodMart,18.4
+G0616,2,"Bánh xếp kiểu Nhật Gyoza nhân thịt heo, gà Ajinomoto 114g",Thuc Pham Che Bien,16500.0,,34000.0,16500.0,Bach Hoa Xanh,106.1
+G0617,2,Bánh bao hình thú Thọ Phát 200g,Thuc Pham Che Bien,39500.0,,29500.0,29500.0,KingFoodMart,33.9
+G0618,2,Gà Fingers chiên giòn C.P 300g,Thuc Pham Che Bien,69000.0,,73500.0,69000.0,Bach Hoa Xanh,6.5
+G0619,2,Há cảo tôm cải bó xôi Cầu Tre 300g,Thuc Pham Che Bien,70500.0,,75000.0,70500.0,Bach Hoa Xanh,6.4
+G0620,2,Mì ý sốt bò bằm SG Food 250g,Thuc Pham Che Bien,28000.0,,35000.0,28000.0,Bach Hoa Xanh,25.0
+G0621,2,Bánh bao nhân thịt heo trứng cút C.P 320g,Thuc Pham Che Bien,35500.0,,15500.0,15500.0,KingFoodMart,129.0
+G0622,2,Hoành thánh tôm thịt Vissan 200g,Thuc Pham Che Bien,37000.0,,42500.0,37000.0,Bach Hoa Xanh,14.9
+G0623,2,Bánh bao nhân thịt heo trứng cút Thọ Phát 250g,Thuc Pham Che Bien,28500.0,,64000.0,28500.0,Bach Hoa Xanh,124.6
+G0624,2,Há cảo mini Cầu Tre 500g,Thuc Pham Che Bien,80000.0,,81000.0,80000.0,Bach Hoa Xanh,1.2
+G0625,2,Bánh xếp hải sản Bibigo 175g,Thuc Pham Che Bien,35500.0,,37000.0,35500.0,Bach Hoa Xanh,4.2
+G0626,2,Sa tế tôm Barona siêu ngon 100g,Gia Vi,13500.0,,12900.0,12900.0,KingFoodMart,4.7
+G0627,2,Ớt bột Hàn Quốc Ông Chà Và 90g,Gia Vi,23100.0,,10800.0,10800.0,KingFoodMart,113.9
+G0628,2,Tiêu đen xay Vipep 50g,Gia Vi,22000.0,,43900.0,22000.0,Bach Hoa Xanh,99.5
+G0629,2,Ớt xay Sông Hương 200g,Gia Vi,22000.0,,23500.0,22000.0,Bach Hoa Xanh,6.8
+G0630,2,Sa tế tôm Cholimex 90g,Gia Vi,10200.0,,9900.0,9900.0,KingFoodMart,3.0
+G0631,2,Ớt khô sa tế Cholimex 100g,Gia Vi,19500.0,,19700.0,19500.0,Bach Hoa Xanh,1.0
+G0632,2,Ly giấy Casavi 180ml,Khac,19000.0,,21500.0,19000.0,Bach Hoa Xanh,13.2
+G0633,2,Trà Lipton nhãn vàng hộp 50g,Ca Phe Tra,37000.0,,45000.0,37000.0,Bach Hoa Xanh,21.6
+G0635,2,Trà chanh Nestea hộp 195g,Ca Phe Tra,30000.0,,41000.0,30000.0,Bach Hoa Xanh,36.7
+G0636,2,Trà Cozy Ice Tea đào 240g,Ca Phe Tra,29000.0,,35000.0,29000.0,Bach Hoa Xanh,20.7
+G0637,2,Chuối già giống Nam Mỹ,Trai Cay,16000.0,,16500.0,16000.0,Bach Hoa Xanh,3.1
+G0638,2,Bưởi da xanh,Trai Cay,42000.0,,42000.0,42000.0,Bach Hoa Xanh,0.0
+G0639,2,Ổi Đài Loan,Trai Cay,14000.0,,25000.0,14000.0,Bach Hoa Xanh,78.6
+G0640,2,Đu đủ vàng,Trai Cay,36750.0,,29000.0,29000.0,KingFoodMart,26.7
+G0641,2,Quýt đường,Trai Cay,22500.0,,65000.0,22500.0,Bach Hoa Xanh,188.9
+G0642,2,Trứng vịt bắc thảo hộp 4 quả (giao ngẫu nhiên thương hiệu),Trung,27000.0,,30500.0,27000.0,Bach Hoa Xanh,13.0
+G0643,2,Tương ớt Chinsu Sriracha 250g,Gia Vi,21000.0,,22000.0,21000.0,Bach Hoa Xanh,4.8
+G0644,2,Tương ớt cay nồng Cholimex 270g,Gia Vi,13800.0,,18500.0,13800.0,Bach Hoa Xanh,34.1
+G0645,2,Xúc xích tiệt trùng Winner Red C.P gói 175g,Thuc Pham Che Bien,10000.0,,10000.0,10000.0,Bach Hoa Xanh,0.0
+G0646,2,Xúc xích ăn liền vị bắp Ponnie cây 28g,Thuc Pham Che Bien,7700.0,,8000.0,7700.0,Bach Hoa Xanh,3.9
+G0648,2,Xúc xích xông khói Superwao Ponnie 450g,Thuc Pham Che Bien,39500.0,,62000.0,39500.0,Bach Hoa Xanh,57.0
+G0649,2,Lạp xưởng tươi Mai Quế Lộ Tiến Tấn Đạt gói 500g,Thuc Pham Che Bien,99500.0,,125000.0,99500.0,Bach Hoa Xanh,25.6
+G0650,2,Chả lụa bì ớt xiêm xanh MEATDeli cây 300g,Thuc Pham Che Bien,55000.0,,89000.0,55000.0,Bach Hoa Xanh,61.8
+G0651,2,Lạp xưởng tiêu truyền thống G Kitchen gói 200g,Thuc Pham Che Bien,39000.0,,48000.0,39000.0,Bach Hoa Xanh,23.1
+G0652,2,Chả lụa que bì ớt xiêm xanh G Kitchen cây 50g,Thuc Pham Che Bien,15000.0,,14500.0,14500.0,KingFoodMart,3.4
+G0653,2,Xúc xích Frankfurter C.P gói 200g,Thuc Pham Che Bien,32500.0,,34000.0,32500.0,Bach Hoa Xanh,4.6
+G0654,2,Lạp xưởng tươi vị tiêu Tiến Tấn Đạt gói 250g,Thuc Pham Che Bien,68500.0,,59500.0,59500.0,KingFoodMart,15.1
+G0655,2,Xúc xích Vealz C.P gói 500g,Thuc Pham Che Bien,43000.0,,91000.0,43000.0,Bach Hoa Xanh,111.6
+G0657,2,Ngũ cốc óc chó & mè đen Xuân An 400g,Do Kho,87500.0,,85000.0,85000.0,KingFoodMart,2.9
+G0658,2,Kẹo socola đậu phộng M&M gói 37g,Banh Keo,,12000.0,26000.0,12000.0,WinMart,116.7
+G0659,2,Kẹo dẻo Happy Cola Haribo gói 80g (1 Gói),Banh Keo,,18900.0,32000.0,18900.0,WinMart,69.3
+G0660,2,Khoai tây vị phô mai Slide hộp 145g (1 Hộp),Banh Keo,,32500.0,46000.0,32500.0,WinMart,41.5
+G0661,2,Bánh Custas Orion hộp 47g (1 Hộp),Banh Keo,,23900.0,13000.0,13000.0,KingFoodMart,83.8
+G0662,2,Bánh mochi trà xanh Royal Family hộp 152g,Banh Keo,,41500.0,50900.0,41500.0,WinMart,22.7
+G0663,2,Snack khoai tây sườn nướng bbq Brazil Lay's gói 90g (1 Gói),Banh Keo,,17200.0,22000.0,17200.0,WinMart,27.9
+G0664,2,O'STAR - SNACK KHOAI TÂY VỊ TẢO GÓI 95G,Banh Keo,,11900.0,22000.0,11900.0,WinMart,84.9
+G0665,2,O'STAR - SNACK KHOAI TÂY VỊ KIMCHI GÓI 95G,Banh Keo,,11900.0,22000.0,11900.0,WinMart,84.9
+G0666,2,Kẹo the vị nho Playmore hũ 22g,Banh Keo,,28600.0,35000.0,28600.0,WinMart,22.4
+G0667,2,Kẹo socola Snickers gói 51g,Banh Keo,,24500.0,23000.0,23000.0,KingFoodMart,6.5
+G0668,2,Kẹo đồ chơi bơm bong bóng Playmore cái 5g,Banh Keo,,53200.0,62000.0,53200.0,WinMart,16.5
+G0669,2,Kẹo ngậm không đường hương đào bạc hà Mentos hộp 35g (1 Hộp),Banh Keo,,31400.0,39000.0,31400.0,WinMart,24.2
+G0670,2,Bánh gạo An vị khoai tây phô mai Orion gói 104.2g,Banh Keo,,20900.0,22500.0,20900.0,WinMart,7.7
+G0671,2,Bánh xốp Quadratini Socola Loacker gói 125g (1 Gói),Banh Keo,,66000.0,63000.0,63000.0,KingFoodMart,4.8
+G0672,2,Bánh Yanyan socola Meiji hộp 50g (1 Hộp),Banh Keo,,25600.0,28000.0,25600.0,WinMart,9.4
+G0673,2,Bánh que vị thịt xông khói Dorkbua gói 50g (1 Gói),Banh Keo,,8200.0,19000.0,8200.0,WinMart,131.7
+G0674,2,Socola Chunky Milo Kitkat thanh 38g (1 Thanh),Banh Keo,,26900.0,32000.0,26900.0,WinMart,19.0
+G0675,2,Snack que Akiko nhân sữa Oishi gói 140g,Banh Keo,,21000.0,24000.0,21000.0,WinMart,14.3
+G0676,2,Kẹo gum Limemint Xylitol hũ 55.1g,Banh Keo,,28800.0,32000.0,28800.0,WinMart,11.1
+G0677,2,Kẹo cao su hương bạc hà Doublemint hộp 32g (1 Hộp),Banh Keo,,31000.0,28000.0,28000.0,KingFoodMart,10.7
+G0678,2,Kẹo ngậm Spearmint Doublemint tuýp 23.8g (1 Tuýp),Banh Keo,,32500.0,35000.0,32500.0,WinMart,7.7
+G0679,2,Socola đen Meiji hộp 50g,Banh Keo,,61500.0,57000.0,57000.0,KingFoodMart,7.9
+G0680,2,Bánh quy kem dâu Oreo gói 110.4g (1 Gói),Banh Keo,,18000.0,17500.0,17500.0,KingFoodMart,2.9
+G0681,2,Kẹo dẻo Goldbears vị chua Haribo gói 80g (1 Gói),Banh Keo,,79800.0,32000.0,32000.0,KingFoodMart,149.4
+G0682,2,Socola trà xanh 4F Kitkat thanh 35g (1 Thanh),Banh Keo,,15900.0,30000.0,15900.0,WinMart,88.7
+G0683,2,Snack vị khoai tây tự nhiên classic Lay’s gói 90g (1 Gói),Banh Keo,,10900.0,23000.0,10900.0,WinMart,111.0
+G0684,2,Trái cây Vinamit gói 250g,Do Kho,,80000.0,75000.0,75000.0,KingFoodMart,6.7
+G0685,2,Snack và đậu thập cẩm Tân Tân hộp 200g,Do Kho,,50000.0,50500.0,50000.0,WinMart,1.0
+G0686,2,OISHI - SNACK TÔM CAY ĐẶC BIỆT 68G,Banh Keo,,5400.0,13000.0,5400.0,WinMart,140.7
+G0687,2,Snack phô mát miếng Oishi gói 68g (1 Gói),Banh Keo,,5400.0,13000.0,5400.0,WinMart,140.7
+G0688,2,Snack cua vị sốt chua ngọt Oishi gói 68g (1 Gói),Banh Keo,,5400.0,13000.0,5400.0,WinMart,140.7
+G0689,2,OISHI - SNACK PHỒNG MỰC 68G,Banh Keo,,5400.0,13000.0,5400.0,WinMart,140.7
+G0690,2,Snack khoai tây vị kem chua hành Lay's Stax hộp 42g (1 Hộp),Banh Keo,,45500.0,21000.0,21000.0,KingFoodMart,116.7
+G0691,2,Snack tôm Ruay Puan gói 30g,Banh Keo,,5800.0,11000.0,5800.0,WinMart,89.7
+G0692,2,Snack khoai tây vị tôm hùm cay Lay's Stax hộp 42g (1 Hộp),Banh Keo,,35000.0,21000.0,21000.0,KingFoodMart,66.7
+G0693,2,Rong biển big roll vị truyền thống Taokaenoi gói 3g,Banh Keo,,28500.0,10000.0,10000.0,KingFoodMart,185.0
+G0694,2,Khoai tây miếng vị kem chua và hành tây Lay's Stax hộp 65g (,Banh Keo,,35500.0,27000.0,27000.0,KingFoodMart,31.5
+G0695,2,Snack rong biển vị truyền thống Bibigo gói 25g (1 Gói),Banh Keo,,12500.0,23000.0,12500.0,WinMart,84.0
+G0696,2,Socola trắng nhân hạt dẻ hiệu Ritter Sport thanh 100g,Banh Keo,,76900.0,66000.0,66000.0,KingFoodMart,16.5
+G0697,2,Snack khoai tây vị cay đặc biệt Karamucho gói 120g (1 Gói),Banh Keo,,24500.0,23000.0,23000.0,KingFoodMart,6.5
+G0698,2,Bánh que trà xanh Pocky hộp 35g,Banh Keo,,17900.0,19500.0,17900.0,WinMart,8.9
+G0699,2,Bánh que dâu Pocky hộp 38g,Banh Keo,,17800.0,19500.0,17800.0,WinMart,9.6
+G0700,2,Bánh que socola Pocky hộp 40g,Banh Keo,,17900.0,19500.0,17900.0,WinMart,8.9
+G0701,2,Bánh gạo Jinju vị bò nướng tiêu Richy gói 134.4g,Banh Keo,,26800.0,26500.0,26500.0,KingFoodMart,1.1
+G0702,2,Kẹo trứng đồ chơi Justice League bộ 10g,Banh Keo,,31000.0,33500.0,31000.0,WinMart,8.1
+G0703,2,Kẹo búp bê Hello Kitty Relkon bộ 10g,Banh Keo,,37000.0,37000.0,37000.0,WinMart,0.0
+G0704,2,Snack khoai tây tảo biển nori Lay's gói 150g (1 Gói),Banh Keo,,33000.0,13000.0,13000.0,KingFoodMart,153.8
+G0705,2,Snack khoai tây vị thăn bò nướng Texas Lay's gói 53g (1 Gói),Banh Keo,,33000.0,13000.0,13000.0,KingFoodMart,153.8
+G0706,2,Snack khoai tây tự nhiên classic Lay's gói 150g (1 Gói),Banh Keo,,33000.0,13000.0,13000.0,KingFoodMart,153.8
+G0707,2,Kẹo dẻo mini burger Trolli gói 170g,Banh Keo,,36300.0,107000.0,36300.0,WinMart,194.8
+G0708,2,Bánh gạo Jinju vị cốm sữa Richy gói 134g,Banh Keo,,25900.0,25500.0,25500.0,KingFoodMart,1.6
+G0709,2,Bánh quy vị socola phô mai Franzzi gói 70g (1 Gói),Banh Keo,,38900.0,25000.0,25000.0,KingFoodMart,55.6
+G0710,2,Bánh bông lan trứng muối Bon hộp 60g (1 Hộp),Banh Keo,,36400.0,25000.0,25000.0,KingFoodMart,45.6
+G0711,2,Snack vị tôm hùm nướng Poca gói 75g,Banh Keo,,10500.0,12000.0,10500.0,WinMart,14.3
+G0712,2,Khoai tây miếng vị tôm hùm nướng ngũ vị Lay's Stax hộp 65g (,Banh Keo,,48000.0,27000.0,27000.0,KingFoodMart,77.8
+G0713,2,Kẹo dẻo vị đào Boom  gói 52.5g (1 Gói),Banh Keo,,12700.0,14000.0,12700.0,WinMart,10.2
+G0714,2,Snack mực vị truyền thống Taleathong gói 100g (1 Gói),Banh Keo,,34000.0,31000.0,31000.0,KingFoodMart,9.7
+G0715,2,Snack khoai tây vị muối tự nhiên Gokochi gói 115g (1 Gói),Banh Keo,,20500.0,22000.0,20500.0,WinMart,7.3
+G0716,2,Kẹo dẻo Burger khổng lồ Funmore 50g (1 Cái),Banh Keo,,31000.0,32000.0,31000.0,WinMart,3.2
+G0717,2,Kẹo dẻo vị dâu Boom  gói 52.5g (1 Gói),Banh Keo,,20400.0,14000.0,14000.0,KingFoodMart,45.7
+G0718,2,Kẹo hương vị bạc hà lục Tic Tac hộp 14.5g (1 Hộp),Banh Keo,,14900.0,16000.0,14900.0,WinMart,7.4
+G0719,2,Socola sữa Dairy Milk Cadbury 160g (1 Thanh),Banh Keo,,83600.0,87000.0,83600.0,WinMart,4.1
+G0720,2,Kẹo chanh bạc hà Ricola gói 40g,Banh Keo,,40800.0,41000.0,40800.0,WinMart,0.5
+G0721,2,Bánh quy bơ hình thú Bahlsen gói 100g,Banh Keo,,56100.0,56000.0,56000.0,KingFoodMart,0.2
+G0722,2,Bánh quy mini hương vani Oreo gói 20.4g (1 Gói),Banh Keo,,6400.0,7000.0,6400.0,WinMart,9.4
+G0723,2,Snack mực tẩm gia vị cực cay Bento gói 18g (1 Gói),Banh Keo,,29500.0,29500.0,29500.0,WinMart,0.0
+G0724,2,Snack ngô giòn vị taco Doritos gói 65g (1 Gói),Banh Keo,,31600.0,32000.0,31600.0,WinMart,1.3
+G0725,2,Snack ngô giòn vị Nacho Cheesier Doritos gói 65g (1 Gói),Banh Keo,,31600.0,32000.0,31600.0,WinMart,1.3
+G0726,2,Bánh kem ốc quế vị sô cô la Pororo hộp 54g,Banh Keo,,60900.0,62000.0,60900.0,WinMart,1.8
+G0727,2,Đậu phộng vị tỏi ớt Tân Tân hộp 260g,Do Kho,,70700.0,68500.0,68500.0,KingFoodMart,3.2
+G0728,2,Snack bắp vị sữa bắp Koi-Mucho gói 57g (1 Gói),Banh Keo,,9900.0,12000.0,9900.0,WinMart,21.2
+G0729,2,Kẹo dẻo cuộn vị cola Playmore gói 21g,Banh Keo,,15000.0,13000.0,13000.0,KingFoodMart,15.4
+G0730,2,Kẹo dẻo cuộn vị dâu Playmore gói 21g,Banh Keo,,15900.0,13000.0,13000.0,KingFoodMart,22.3
+G0731,2,Bánh đậu xanh Rồng Vàng Hoàng Gia hộp 300g (1 Hộp),Banh Keo,,52600.0,42700.0,42700.0,KingFoodMart,23.2
+G0732,2,Socola minis M&M tuýp 35g,Banh Keo,,32200.0,34000.0,32200.0,WinMart,5.6
+G0733,2,Kẹo dẻo xếp hình Playmore Gói 64g,Banh Keo,,33000.0,37000.0,33000.0,WinMart,12.1
+G0734,2,Bánh sừng bò socola Bauli Moonfils gói 45g (1 Gói),Banh Keo,,10600.0,10500.0,10500.0,KingFoodMart,1.0
+G0735,2,Sandwich khoai tây gạo lứt Momiji túi 300g (1 Túi),Banh Keo,,27000.0,30000.0,27000.0,WinMart,11.1
+G0736,2,Bánh sừng bò hương vanila Bauli Moonfils gói 45g (1 Gói),Banh Keo,,10600.0,10500.0,10500.0,KingFoodMart,1.0
+G0737,2,Xịt côn trùng G hương cam chanh Jumbo Vape chai 600ml (1 Cha,Do Dung Gia Dinh,,68700.0,69000.0,68700.0,WinMart,0.4
+G0738,2,Bình xịt côn trùng Jet Gold Ars chai 600ml (1 Chai),Do Dung Gia Dinh,,67800.0,69000.0,67800.0,WinMart,1.8
+G0739,2,Phomai hun khói Solse gói 100g (1 Gói),Sua,,68000.0,69900.0,68000.0,WinMart,2.8
+G0740,2,Phô mai lát Mozzarella Zott gói 200g (1 Gói),Sua,,73700.0,67900.0,67900.0,KingFoodMart,8.5
+G0741,2,Phô mai vuông vị sữa 24 viên Belcube hộp 125g (1 Hộp),Sua,,47500.0,67000.0,47500.0,WinMart,41.1
+G0742,2,Phô mai 8M light epx Con Bò cười hộp 120g,Sua,,38500.0,39900.0,38500.0,WinMart,3.6
+G0743,2,Bơ lạt Westgold khối 250g (1 Khối),Sua,,123000.0,116000.0,116000.0,KingFoodMart,6.0
+G0744,2,Phô mai hun khói Solse gói 200g,Sua,,77000.0,119900.0,77000.0,WinMart,55.7
+G0745,2,Phô mai Con Bò Cười 16 miếng hộp 224g (1 Hộp),Sua,,34000.0,39900.0,34000.0,WinMart,17.4
+G0746,2,Phô mai Nhật vị vanilla QBB hộp 90g,Sua,,68800.0,81900.0,68800.0,WinMart,19.0
+G0747,2,Phô mai Nhật các loại hạt dinh dưỡng QBB hộp 90g (1 Hộp),Sua,,79400.0,74000.0,74000.0,KingFoodMart,7.3
+G0748,2,Bơ lạt tự nhiên TH True Milk Vỉ 10 góix 10g,Sua,,77000.0,35900.0,35900.0,KingFoodMart,114.5
+G0749,2,Bột chiên giòn nêm gia vị Meizan gói 150g (1 Gói),Do Kho,,8600.0,10000.0,8600.0,WinMart,16.3
+G0750,2,Cà phê hòa tan đen đá 2in1 Nescafe túi 35 gói x 16g (1 Túi),Ca Phe Tra,,139000.0,75000.0,75000.0,KingFoodMart,85.3
+G0751,2,Cà phê rang xay culi Highlands Coffee gói 200g,Ca Phe Tra,,125800.0,110000.0,110000.0,KingFoodMart,14.4
+G0752,2,Cà phê 3in1 gu mạnh G7 hộp 12 gói x 25g,Ca Phe Tra,,79800.0,60500.0,60500.0,KingFoodMart,31.9
+G0753,2,Cà phê 3in1 Gold Original Vinacafé túi 40 gói x 20g (1 Túi),Ca Phe Tra,,95600.0,125000.0,95600.0,WinMart,30.8
+G0754,2,Cà phê hòa tan đen G7 bịch 50 gói x 15g,Ca Phe Tra,,129300.0,198000.0,129300.0,WinMart,53.1
+G0755,2,Sữa tắm gội toàn thân mềm mịn chai Johnson’S chai 500ml,Khac,,192500.0,196000.0,192500.0,WinMart,1.8
+G0756,2,Bàn chải đánh răng trẻ em cao cấp P/S 2-6 tuổi,Khac,,32500.0,29000.0,29000.0,KingFoodMart,12.1
+G0757,2,Kem rửa mặt sạch sâu dưỡng ẩm advanced nourish hyaluron Hada,Cham Soc Ca Nhan,,82500.0,75000.0,75000.0,KingFoodMart,10.0
+G0758,2,Dầu gội óng mượt rạng ngời Sunsilk chai 650g,Cham Soc Ca Nhan,,95300.0,97000.0,95300.0,WinMart,1.8
+G0759,2,Dầu gội suôn mượt óng ả Pantene chai 900g (1 Chai),Cham Soc Ca Nhan,,95300.0,225000.0,95300.0,WinMart,136.1
+G0760,2,Dầu gội Attitude Romano chai 650g (1 Chai),Cham Soc Ca Nhan,,189400.0,191000.0,189400.0,WinMart,0.8
+G0761,2,Sữa tắm charming Enchanteur chai 650g,Cham Soc Ca Nhan,,189000.0,196000.0,189000.0,WinMart,3.7
+G0762,2,Sữa tắm classic Romano chai 650g,Cham Soc Ca Nhan,,182700.0,186000.0,182700.0,WinMart,1.8
+G0763,2,Sữa tắm Lifebuoy chăm sóc da chai 800g,Cham Soc Ca Nhan,,150800.0,144000.0,144000.0,KingFoodMart,4.7
+G0764,2,Sữa tắm mát lạnh sảng khoái Lifebuoy chai 800g,Cham Soc Ca Nhan,,161100.0,181000.0,161100.0,WinMart,12.4
+G0765,2,Sữa tắm Sensation Enchanteur chai 650g (1 Chai),Cham Soc Ca Nhan,,192500.0,158000.0,158000.0,KingFoodMart,21.8
+G0766,2,Sữa tắm trắng dưỡng ẩm charming Enchanteur chai 650g,Cham Soc Ca Nhan,,208200.0,158000.0,158000.0,KingFoodMart,31.8
+G0767,2,Sữa tắm cao cấp VIP Romano chai 650g,Cham Soc Ca Nhan,,211100.0,213000.0,211100.0,WinMart,0.9
+G0768,2,Kem đánh răng gentle whitening Sensodyne tuýp 160g,Cham Soc Ca Nhan,,73700.0,109000.0,73700.0,WinMart,47.9
+G0769,2,Bàn chải đánh răng Slimsoft Charcoal Colgate bộ 2 cây (1 Bộ),Cham Soc Ca Nhan,,49000.0,58000.0,49000.0,WinMart,18.4
+G0770,2,Lăn khử mùi classic Romano chai 50ml,Cham Soc Ca Nhan,,69800.0,68000.0,68000.0,KingFoodMart,2.6
+G0771,2,Lăn khử mùi VIP Impress Romano chai 50ml (1 Chai),Cham Soc Ca Nhan,,78500.0,59000.0,59000.0,KingFoodMart,33.1
+G0772,2,Cây dao cạo Vector Gillette vỉ 2 lưỡi (1 Cái),Cham Soc Ca Nhan,,67000.0,32000.0,32000.0,KingFoodMart,109.4
+G0773,2,Băng vệ sinh khô thoáng siêu mỏng cánh Kotex 8 miếng (1 Gói),Cham Soc Ca Nhan,,17500.0,17000.0,17000.0,KingFoodMart,2.9
+G0774,2,Băng vệ sinh siêu thấm siêu mỏng cánh Diana gói 20 miếng,Cham Soc Ca Nhan,,23500.0,50500.0,23500.0,WinMart,114.9
+G0775,2,Băng vệ sinh hằng ngày kháng khuẩn Diana gói 40 miếng (1 Gói,Cham Soc Ca Nhan,,18400.0,33000.0,18400.0,WinMart,79.3
+G0776,2,Băng vệ sinh Sensi siêu mỏng cánh 23cm Diana gói 8 miếng,Cham Soc Ca Nhan,,52500.0,25000.0,25000.0,KingFoodMart,110.0
+G0777,2,Khăn ướt vệ sinh không mùi Mamamy gói 100 tờ (1 Gói),Do Dung Gia Dinh,,18900.0,20000.0,18900.0,WinMart,5.8
+G0778,2,Khăn ướt không mùi baby Nuna gói 100 tờ (1 Gói),Do Dung Gia Dinh,,47200.0,41500.0,41500.0,KingFoodMart,13.7
+G0779,2,Bao cao su Performa Durex hộp 12 cái,Cham Soc Ca Nhan,,78000.0,78000.0,78000.0,WinMart,0.0
+G0780,2,Sữa tắm dưỡng ẩm hương hoa hồng & đinh hương Senka chai 500m,Cham Soc Ca Nhan,,217000.0,217000.0,217000.0,WinMart,0.0
+G0781,2,Xà bông cục bảo vệ vượt trội Lifebuoy hộp 90g (1 Cái),Cham Soc Ca Nhan,,15100.0,15500.0,15100.0,WinMart,2.6
+G0782,2,Bàn chải đánh răng Colgate 360 charcoal spiral 1 cây,Cham Soc Ca Nhan,,39500.0,52000.0,39500.0,WinMart,31.6
+G0783,2,Băng vệ sinh ban đêm dạng quần size M/L Kotex gói 5 miếng (1,Cham Soc Ca Nhan,,29600.0,62000.0,29600.0,WinMart,109.5
+G0784,2,Băng vệ sinh Kotex mini meow siêu mềm gói 8 miếng,Cham Soc Ca Nhan,,19100.0,18000.0,18000.0,KingFoodMart,6.1
+G0785,2,Dầu gội VIP VISION Romano chai 650g,Cham Soc Ca Nhan,,214100.0,218000.0,214100.0,WinMart,1.8
+G0786,2,Sữa tắm botanicals phong lan quyến rũ Lux chai 570g (1 Chai),Cham Soc Ca Nhan,,155700.0,157000.0,155700.0,WinMart,0.8
+G0787,2,Sữa tắm botanicals hồng Pháp nồng nàn Lux chai 570g (1 Chai),Cham Soc Ca Nhan,,155700.0,157000.0,155700.0,WinMart,0.8
+G0788,2,Sữa tắm tràm trà muối hồng Lifebuoy chai 800g + sữa tắm 200g,Cham Soc Ca Nhan,,229800.0,195000.0,195000.0,KingFoodMart,17.8
+G0789,2,Băng vệ sinh siêu mỏng có cánh 24cm Whisper gói 18 miếng (1 ,Cham Soc Ca Nhan,,110900.0,59000.0,59000.0,KingFoodMart,88.0
+G0790,2,Tắm gội gentleman Romano chai 650g,Cham Soc Ca Nhan,,189400.0,191000.0,189400.0,WinMart,0.8
+G0791,2,Khăn ướt lau bề mặt đa năng Maxkleen túi 30 miếng,Do Dung Gia Dinh,,32400.0,25000.0,25000.0,KingFoodMart,29.6
+G0792,2,Bông tẩy trang 2 công dụng Pop-Puf túi 90 miếng (1 Túi),Cham Soc Ca Nhan,,27000.0,25000.0,25000.0,KingFoodMart,8.0
+G0793,2,Sữa tắm nước hoa Violet Dream On The Body chai 500g (1 Chai),Cham Soc Ca Nhan,,250400.0,150000.0,150000.0,KingFoodMart,66.9
+G0794,2,Khăn giấy rút tre Elène 3 lớp gói 100 tờ,Do Dung Gia Dinh,,7600.0,7900.0,7600.0,WinMart,3.9
+G0795,2,Bàn chải đánh răng Optic White Colgate bộ 2 cây (1 Bộ),Cham Soc Ca Nhan,,87000.0,105000.0,87000.0,WinMart,20.7
+G0796,2,Băng vệ sinh sensi cool fresh siêu mỏng cánh 23cm Diana gói ,Cham Soc Ca Nhan,,25000.0,25000.0,25000.0,WinMart,0.0
+G0797,2,Băng vệ sinh Sensi Cool Fresh siêu mỏng không cánh 23cm Dian,Cham Soc Ca Nhan,,23500.0,52500.0,23500.0,WinMart,123.4
+G0798,2,Xịt ngăn mùi toàn thân gold Axe chai 135ml,Cham Soc Ca Nhan,,106100.0,108000.0,106100.0,WinMart,1.8
+G0799,2,Xịt khử mùi powder soft Dove chai 150ml,Cham Soc Ca Nhan,,123800.0,125000.0,123800.0,WinMart,1.0
+G0800,2,Bông tăm kháng khuẩn cho trẻ em Jomi hộp 160 cây,Cham Soc Ca Nhan,,33000.0,32500.0,32500.0,KingFoodMart,1.5
+G0801,2,Tăm bông kháng khuẩn Jomi hộp 200 cây (1 Hộp),Cham Soc Ca Nhan,,34500.0,33000.0,33000.0,KingFoodMart,4.5
+G0802,2,Sữa tắm sáng mịn Matcha lựu đỏ Hazeline chai 800g (1 Chai),Cham Soc Ca Nhan,,109000.0,108000.0,108000.0,KingFoodMart,0.9
+G0803,2,Khăn giấy lụa À La Vie Bless You 2 lớp hộp 180 tờ,Do Dung Gia Dinh,,24900.0,25500.0,24900.0,WinMart,2.4
+G0804,2,Giấy vệ sinh À La Vie Bless You 2 lớp lốc 10 cuộn,Do Dung Gia Dinh,,69000.0,97000.0,69000.0,WinMart,40.6
+G0805,2,Băng vệ sinh Kotex ban đêm siêu mỏng cánh 35cm gói 3 miếng (,Cham Soc Ca Nhan,,16000.0,19700.0,16000.0,WinMart,23.1
+G0806,2,Tắm gội 2IN1 Attitude Romano chai 650ml (1 Chai),Cham Soc Ca Nhan,,187600.0,191000.0,187600.0,WinMart,1.8
+G0807,2,Bàn chải đánh răng tinh chất trà đen Oral B bộ 3 cây,Cham Soc Ca Nhan,,34500.0,60000.0,34500.0,WinMart,73.9
+G0808,2,Giấy vệ sinh L'amour Bless You 3 lớp lốc 10 cuộn,Do Dung Gia Dinh,,136500.0,138000.0,136500.0,WinMart,1.1
+G0809,2,Băng vệ sinh ban đêm dạng quần size M-L Diana gói 5 miếng (1,Cham Soc Ca Nhan,,39800.0,93000.0,39800.0,WinMart,133.7
+G0810,2,Sữa rửa mặt tạo bọt Perfect Whip Senka tuýp 120g (1 Tuýp),Cham Soc Ca Nhan,,115900.0,109000.0,109000.0,KingFoodMart,6.3
+G0811,2,Nước rửa tay cho tay làm bếp Lifebuoy chai 450g,Cham Soc Ca Nhan,,58500.0,78000.0,58500.0,WinMart,33.3
+G0812,2,Nước rửa tay làm bếp Lifebuoy túi 400g (1 Túi),Cham Soc Ca Nhan,,36400.0,59000.0,36400.0,WinMart,62.1
+G0813,2,Dung dịch vệ sinh phụ nữ Soft & Silky Lactacyd chai 150ml (1,Cham Soc Ca Nhan,,63500.0,66000.0,63500.0,WinMart,3.9
+G0814,2,Sữa tắm dưỡng sáng matcha lựu đỏ Hazeline chai 800g (1 Chai),Cham Soc Ca Nhan,,94500.0,98000.0,94500.0,WinMart,3.7
+G0815,2,Băng vệ sinh siêu mỏng cánh 1mm 22.5cm Laurier gói 10 miếng ,Cham Soc Ca Nhan,,41500.0,43000.0,41500.0,WinMart,3.6
+G0816,2,Băng vệ sinh sensi cool fresh siêu mỏng cánh Diana gói 20 mi,Cham Soc Ca Nhan,,55500.0,55000.0,55000.0,KingFoodMart,0.9
+G0817,2,Băng vệ sinh Kotex thảo dược max cool siêu mỏng cánh gói 8 m,Cham Soc Ca Nhan,,23600.0,25000.0,23600.0,WinMart,5.9
+G0818,2,Kem đánh răng rapid action whitening Sensodyne tuýp 100g,Cham Soc Ca Nhan,,97200.0,99000.0,97200.0,WinMart,1.9
+G0819,2,Combo 2 Túi Khoai Lang Giống Nhật Xuất Khẩu 500g,Rau Cu Qua,,42900.0,29500.0,29500.0,KingFoodMart,45.4
+G0820,2,Cà chua cherry mix Hasfarm hộp 200g (1 Hộp),Rau Cu Qua,,29900.0,17000.0,17000.0,KingFoodMart,75.9
+G0821,2,Ớt xay hộp 50g (1 Hộp),Rau Cu Qua,,4900.0,7900.0,4900.0,WinMart,61.2
+G0822,2,Tỏi Hải Dương gói 200g (1 Gói),Rau Cu Qua,,9900.0,25000.0,9900.0,WinMart,152.5
+G0823,2,Hạt sen tươi gói 200g (1 Gói),Rau Cu Qua,,65900.0,69000.0,65900.0,WinMart,4.7
+G0824,2,Dầu olive pomace Olivoila chai 750ml,Gia Vi,,237000.0,225000.0,225000.0,KingFoodMart,5.3
+G0825,2,Combo 2 dầu Olive Extra Virgin Olivoila 250ml (2 Chai),Gia Vi,,103100.0,111000.0,103100.0,WinMart,7.7
+G0826,2,Dầu mè Tường An chai 400ml,Gia Vi,,58100.0,55000.0,55000.0,KingFoodMart,5.6
+G0827,2,Dầu hướng dương tự nhiên Sloboda chai 1L (1 Chai),Gia Vi,,68000.0,77000.0,68000.0,WinMart,13.2
+G0828,2,Dầu dừa tinh khiết Vietcoco chai 500ml,Gia Vi,,90700.0,96500.0,90700.0,WinMart,6.4
+G0829,2,Dầu gạo lứt Light Tường An chai 1L,Gia Vi,,69500.0,77600.0,69500.0,WinMart,11.7
+G0830,2,Dầu hào nấm hương Maggi chai 350g,Gia Vi,,33700.0,29500.0,29500.0,KingFoodMart,14.2
+G0831,2,Xịt phòng hương lanvender Glade chai 280ml (1 Chai),Do Dung Gia Dinh,,44000.0,56000.0,44000.0,WinMart,27.3
+G0832,2,Sáp thơm hương lavender thư giãn Ami hộp 200g,Do Dung Gia Dinh,,41200.0,37000.0,37000.0,KingFoodMart,11.4
+G0833,2,Giấy thấm dầu Kokusai túi 20 tờ (1 Cái),Do Dung Gia Dinh,,35300.0,30000.0,30000.0,KingFoodMart,17.7
+G0834,2,Pin Max AAA E92 BP4+2 Energizer vỉ 100g (1 Vỉ),Khac,,45000.0,90000.0,45000.0,WinMart,100.0
+G0835,2,Pin Max AA E91 BP4+2 Energizer vỉ 100g (1 Vỉ),Khac,,45000.0,90000.0,45000.0,WinMart,100.0
+G0836,2,Túi thực phẩm Shinsen 3l 25 x 35 cm Inochi (1 Cái),Do Dung Gia Dinh,,36000.0,22000.0,22000.0,KingFoodMart,63.6
+G0837,2,Combo 2 găng tay tự hủy sinh học size L hộp 100 cái x 2,Do Dung Gia Dinh,,17700.0,30000.0,17700.0,WinMart,69.5
+G0838,2,Màng bọc thực phẩm PE 30cm*150m Deodeo hộp 400g (1 Hộp),Do Dung Gia Dinh,,83000.0,75000.0,75000.0,KingFoodMart,10.7
+G0840,2,Nước tăng lực ABC nắp đỏ Redbull 145ml (1 Chai),Do Uong,,12500.0,15000.0,12500.0,WinMart,20.0
+G0841,2,Nước khoáng thiên nhiên Miocen 1l (1 Chai),Do Uong,,8900.0,10000.0,8900.0,WinMart,12.4
+G0842,2,Nước ép lựu táo Vfresh hộp 1l (1 Hộp),Do Uong,,47000.0,63000.0,47000.0,WinMart,34.0
+G0843,2,Ngũ cốc dinh dưỡng B'fast gói 500g (1 Gói),Ca Phe Tra,,55400.0,58000.0,55400.0,WinMart,4.7
+G0845,2,Nước dừa xiêm xanh Cocoxim hộp 1l,Do Uong,,19000.0,19000.0,19000.0,WinMart,0.0
+G0846,2,Trà oolong Tea+ Green chai 450ml (1 Chai),Do Uong,,18500.0,11000.0,11000.0,KingFoodMart,68.2
+G0847,2,Ngũ cốc yến mạch hạnh nhân và hạt chia Xuân An gói 400g,Ca Phe Tra,,87000.0,85000.0,85000.0,KingFoodMart,2.4
+G0848,2,Trà hương bưởi Green Time 580ml (1 Chai),Do Uong,,18600.0,18700.0,18600.0,WinMart,0.5
+G0849,2,Nước bổ sung ion Pocari hộp 5 gói x 13g (1 Hộp),Do Uong,,25000.0,24000.0,24000.0,KingFoodMart,4.2
+G0850,2,Nước dừa xiêm sen Cocoxim 1l (1 hộp),Do Uong,,19000.0,43000.0,19000.0,WinMart,126.3
+G0851,2,Nước bổ sung vitamin C vị cam C-vitt chai 140ml (1 Chai),Do Uong,,15500.0,15000.0,15000.0,KingFoodMart,3.3
+G0852,2,Nước bổ sung vitamin C vị lựu chai C-vitt 140ml (1 Chai),Do Uong,,15500.0,15000.0,15000.0,KingFoodMart,3.3
+G0853,2,Nước ngọt có ga Coca Cola lon 160ml,Do Uong,,49500.0,25000.0,25000.0,KingFoodMart,98.0
+G0854,2,Trà hoa cúc mật túi lọc Vinatea hộp 20 túi x 2g,Ca Phe Tra,,44900.0,39500.0,39500.0,KingFoodMart,13.7
+G0855,2,Trà hoa nhài túi lọc Vinatea hộp 25 túi x 2g,Ca Phe Tra,,41800.0,40500.0,40500.0,KingFoodMart,3.2
+G0857,2,Nước ép trái cây thạch blackcurrant Jele túi 150g,Do Uong,,17100.0,19000.0,17100.0,WinMart,11.1
+G0858,2,Nước ép trái cây thạch collagen Jele túi 150g,Do Uong,,17100.0,19000.0,17100.0,WinMart,11.1
+G0859,2,Yến sào có đường Thiên Việt hộp 6 hũ x 70ml,Do Uong,,284000.0,262000.0,262000.0,KingFoodMart,8.4
+G0860,2,Dầu gạo lứt Simply chai 1L (1 Chai),Do Kho,,67300.0,59000.0,59000.0,KingFoodMart,14.1
+G0861,2,Nước giặt matic vườn hoa thơm ngát Downy túi 2kg,Khac,,129000.0,191000.0,129000.0,WinMart,48.1
+G0862,2,Sữa chua uống thanh trùng có đường Lothamilk chai 500ml (1 C,Khac,,15600.0,33000.0,15600.0,WinMart,111.5
+G0863,2,Sốt mayonnaise hương gạo rang Simply chai 230g,Gia Vi,,27300.0,29000.0,27300.0,WinMart,6.2
+G0864,2,Nước sốt mè rang Kewpie chai 500ml,Gia Vi,,45900.0,125000.0,45900.0,WinMart,172.3
+G0865,2,Mật ong chín hoa miền núi Honimore chai 630g (1 Chai),Gia Vi,,264300.0,298000.0,264300.0,WinMart,12.8
+G0866,2,Nước dùng hoàn chỉnh lẩu Thái Barona gói 180g,Gia Vi,,34200.0,33000.0,33000.0,KingFoodMart,3.6
+G0867,2,Xốt gia vị hoàn chỉnh cà ri Barona gói 80g,Gia Vi,,11900.0,12000.0,11900.0,WinMart,0.8
+G0868,2,Xốt gia vị hoàn chỉnh thịt nướng sả Barona gói 80g,Gia Vi,,12100.0,12700.0,12100.0,WinMart,5.0
+G0869,2,Combo 6 chai nước mắm cá cơm 10N Hồng Hạnh chai 900ml (1 Cha,Gia Vi,,98300.0,39000.0,39000.0,KingFoodMart,152.1
+G0870,2,Gia vị hoàn chỉnh thịt kho Knorr gói 28g,Gia Vi,,7400.0,7300.0,7300.0,KingFoodMart,1.4
+G0871,2,Gia vị hoàn chỉnh cá kho Knorr gói 30g,Gia Vi,,7300.0,7300.0,7300.0,WinMart,0.0
+G0872,2,Tương cà chua SS Heinz chai 300g,Gia Vi,,36600.0,36000.0,36000.0,KingFoodMart,1.7
+G0873,2,Xốt mayonnaise ngọt dịu Ajinomoto chai 130g,Gia Vi,,24100.0,23000.0,23000.0,KingFoodMart,4.8
+G0874,2,Hạt nêm vị nấm hương Maggi gói 450g,Gia Vi,,54100.0,53500.0,53500.0,KingFoodMart,1.1
+G0875,2,Xốt gia vị hoàn chỉnh thịt nướng ngũ vị Barona gói 80g,Gia Vi,,12700.0,12700.0,12700.0,WinMart,0.0
+G0876,2,Muối tôm ớt kiểu Tây Ninh DH Foods hũ 110g,Gia Vi,,20000.0,19600.0,19600.0,KingFoodMart,2.0
+G0877,2,Muối chấm hoa quả DH Foods hũ 110g,Gia Vi,,20000.0,19500.0,19500.0,KingFoodMart,2.6
+G0878,2,Xốt gia vị hoàn chỉnh nướng muối ớt Barona gói 80g,Gia Vi,,12800.0,12000.0,12000.0,KingFoodMart,6.7
+G0879,2,Xốt gia vị hoàn chỉnh bún bò Huế Barona gói 110g (1 Gói),Gia Vi,,16100.0,16300.0,16100.0,WinMart,1.2
+G0880,2,Nước dùng cô đặc vị thái SG Food gói 180g,Gia Vi,,21900.0,21700.0,21700.0,KingFoodMart,0.9
+G0881,2,Xốt gia vị hoàn chỉnh xào xả ớt Barona gói 80g,Gia Vi,,14900.0,12700.0,12700.0,KingFoodMart,17.3
+G0882,2,Xốt ướp xá xíu Cholimex gói 70g,Gia Vi,,8800.0,8500.0,8500.0,KingFoodMart,3.5
+G0883,2,Râu bạch tuộc chần đông lạnh 200g (1 vỉ),Hai San,,195000.0,105000.0,105000.0,KingFoodMart,85.7
+G0884,2,Mực ống (đã làm sạch túi mực) Hải Nam vỉ 300g (1 Vỉ),Hai San,,170000.0,79000.0,79000.0,KingFoodMart,115.2
+G0885,2,Nghêu thịt Lenger vỉ 200g,Hai San,,59000.0,63000.0,59000.0,WinMart,6.8
+G0886,2,Mực nướng cán duỗi tẩm ớt Hải Nam gói 60g (1 Gói),Hai San,,87000.0,88000.0,87000.0,WinMart,1.1
+G0887,2,Nước rửa chén thiên nhiên lô hội Sunlight túi 2kg (1 Túi),Do Dung Gia Dinh,,49900.0,35000.0,35000.0,KingFoodMart,42.6
+G0888,2,Nước giặt Matic sạch sâu vượt trội cửa trên Omo túi 4.1kg (1,Do Dung Gia Dinh,,253400.0,258000.0,253400.0,WinMart,1.8
+G0889,2,Nước lau sàn hương hoa ylang Gift túi 3.6kg (1 Túi),Do Dung Gia Dinh,,91400.0,67000.0,67000.0,KingFoodMart,36.4
+G0890,2,Nước giặt matic bền đẹp cửa trước Omo túi 2.8kg (1 Túi),Do Dung Gia Dinh,,143500.0,181000.0,143500.0,WinMart,26.1
+G0891,2,Nước xả vải làn gió mát Downy túi 2.4 lít,Do Dung Gia Dinh,,185600.0,189000.0,185600.0,WinMart,1.8
+G0892,2,Nước xả Comfort hương nước hoa tinh tế túi 3.1L,Do Dung Gia Dinh,,140400.0,238000.0,140400.0,WinMart,69.5
+G0893,2,Nước giặt hương đam mê cửa trước Ariel túi 3.05kg (1 Túi),Do Dung Gia Dinh,,232200.0,237000.0,232200.0,WinMart,2.1
+G0894,2,Nước lau sàn tinh dầu thảo mộc hoa hạ bạc hà Sunlight chai 1,Do Dung Gia Dinh,,34000.0,35000.0,34000.0,WinMart,2.9
+G0895,2,Nước lau sàn tinh dầu thảo mộc hoa hạ & bạc hà Sunlight túi ,Do Dung Gia Dinh,,92200.0,61000.0,61000.0,KingFoodMart,51.1
+G0896,2,Nước lau sàn tinh dầu thảo mộc hoa lily hương thảo Sunlight ,Do Dung Gia Dinh,,34000.0,35000.0,34000.0,WinMart,2.9
+G0897,2,Nước giặt hương Downy nắng sớm cửa trước Ariel túi 3.2kg (1 ,Do Dung Gia Dinh,,215000.0,237000.0,215000.0,WinMart,10.2
+G0898,2,Viên vệ sinh bồn cầu hương Lavender VIM vỉ 55g,Do Dung Gia Dinh,,27500.0,28000.0,27500.0,WinMart,1.8
+G0899,2,Nước xả mềm vải dịu nhẹ thơm hương phấn Comfort túi 3L (1 Tú,Do Dung Gia Dinh,,169900.0,185000.0,169900.0,WinMart,8.9
+G0900,2,Nước rửa chén thiên nhiên muối khoáng & lô hội Sunlight túi ,Do Dung Gia Dinh,,34400.0,30000.0,30000.0,KingFoodMart,14.7
+G0901,2,Nước xả nước hoa thiên nhiên bella Comfort túi 2.8l (1 Túi),Do Dung Gia Dinh,,233700.0,219000.0,219000.0,KingFoodMart,6.7
+G0902,2,Kim chi cải thảo cắt lát Ông Kim's 300g (1 hộp),Thuc Pham Che Bien,,14200.0,26000.0,14200.0,WinMart,83.1
+G0903,2,Mì Shin Ramyun vị gà cay Nongshim gói 120g (1 Gói),Mi Pho Bun,,27800.0,29000.0,27800.0,WinMart,4.3
+G0904,2,Mì xào gà cay phô mai Hàn quốc Nissin gói 72g (1 Gói),Mi Pho Bun,,8000.0,8300.0,8000.0,WinMart,3.8
+G0905,2,Mì spaghetti no3 Agnesi gói 500g (1 Gói),Mi Pho Bun,,64000.0,63000.0,63000.0,KingFoodMart,1.6
+G0907,2,Mì tươi Ottogi gói 200g,Mi Pho Bun,,43400.0,17900.0,17900.0,KingFoodMart,142.5
+G0908,2,Mì tôm chua cay Kokomi gói 90g (1 Gói),Mi Pho Bun,,7500.0,4500.0,4500.0,KingFoodMart,66.7
+G0910,2,Sốt tokpokki vị phô mai Hàn Quốc O'food gói 120g,Mi Pho Bun,,27200.0,25000.0,25000.0,KingFoodMart,8.8
+G0911,2,Bánh gạo Tokpokki Hàn Quốc vị phô mai O'food gói 140g (1 Gói,Mi Pho Bun,,27200.0,33500.0,27200.0,WinMart,23.2
+G0912,2,Sốt tokpokki truyền thống Hàn Quốc  O'food gói 120g,Mi Pho Bun,,27200.0,26000.0,26000.0,KingFoodMart,4.6
+G0913,2,Mì chay Meizan cao cấp gói 250g,Mi Pho Bun,,13300.0,18700.0,13300.0,WinMart,40.6
+G0914,2,Miến Phú Hương vị thịt bằm Acecook gói 55g (1 gói),Mi Pho Bun,,11500.0,11500.0,11500.0,WinMart,0.0
+G0915,2,Phở ăn liền Đệ nhất hương vị phở bò Acecook gói 65g,Mi Pho Bun,,8100.0,8700.0,8100.0,WinMart,7.4
+G0916,2,Miến Phú Hương hương vị sườn heo Acecook 55g (1 Gói),Mi Pho Bun,,11500.0,11500.0,11500.0,WinMart,0.0
+G0917,2,Miến Phú Hương yến tiệc Acecook gói 210g (1 Gói),Mi Pho Bun,,36300.0,34700.0,34700.0,KingFoodMart,4.6
+G0918,2,Thùng phở gà hoàng gia có thịt thật Vifon tô 120g (18 Tô),Mi Pho Bun,,440000.0,420000.0,420000.0,KingFoodMart,4.8
+G0919,2,Bánh tráng 16cm Việt San gói 160g,Mi Pho Bun,,20400.0,15000.0,15000.0,KingFoodMart,36.0
+G0920,2,Phở xốt thịt vị bò Vifon gói 75g (1 Gói),Mi Pho Bun,,10900.0,11000.0,10900.0,WinMart,0.9
+G0921,2,Bánh gạo topokki vị phô mai Young Poong gói 240g (1 Gói),Mi Pho Bun,,43100.0,69000.0,43100.0,WinMart,60.1
+G0922,2,Ngũ cốc dinh dưỡng Froot Loops Kellogg's hộp 285g (1 Hộp),Do Kho,,99500.0,135000.0,99500.0,WinMart,35.7
+G0923,2,Ngũ cốc ăn sáng Milo Nestle hộp 150g,Do Kho,,70500.0,69000.0,69000.0,KingFoodMart,2.2
+G0924,2,Cải bó xôi baby hộp 100g (1 Hộp),Rau Cu Qua,,18320.0,45000.0,18320.0,WinMart,145.6
+G0925,2,Nấm đùi gà VN gói 200g (1 Gói),Rau Cu Qua,,36720.0,20000.0,20000.0,KingFoodMart,83.6
+G0926,2,Táo Envy New Zealand hộp 3 quả (1 Hộp),Trai Cay,,179000.0,219000.0,179000.0,WinMart,22.3
+G0927,2,Măng chua thái sẵn Kim Bôi túi 300g (1 Túi),Rau Cu Qua,,32500.0,28000.0,28000.0,KingFoodMart,16.1
+G0928,2,Măng giang đặc sản túi 300g (1 Túi),Rau Cu Qua,,39900.0,41500.0,39900.0,WinMart,4.0
+G0929,2,Xoài dài giống Đài Loan (1 kg),Trai Cay,,52900.0,23000.0,23000.0,KingFoodMart,130.0
+G0930,2,Kiwi New Zealand Zespri vàng (1kg),Trai Cay,,259000.0,249000.0,249000.0,KingFoodMart,4.0
+G0931,2,Táo Mỹ Gala size 90-110 (1 Kg),Trai Cay,,129000.0,89000.0,89000.0,KingFoodMart,44.9
+G0932,2,Táo New Zealand Rockit 4 trái (1 Ống),Trai Cay,,119900.0,129000.0,119900.0,WinMart,7.6
+G0933,2,Cam vàng Úc hộp 3 trái 900g (1 Hộp),Trai Cay,,89900.0,129000.0,89900.0,WinMart,43.5
+G0934,2,Xoài Keo Vàng (1KG),Trai Cay,,45000.0,35000.0,35000.0,KingFoodMart,28.6
+G0935,2,Tảo Jaban truyền thống Gimjaban gói 40g (1 Gói),Do Kho,,65800.0,57000.0,57000.0,KingFoodMart,15.4
+G0936,2,Rong biển trộn cơm hải sản Genkai gói 40g (1 Gói),Do Kho,,39000.0,40000.0,39000.0,WinMart,2.6
+G0937,2,Tảo cuốn cơm Godbawee gói 20g (1 Gói),Do Kho,,37400.0,51500.0,37400.0,WinMart,37.7
+G0938,2,Sữa bột hương vani Pediasure hộp 850g,Sua,,339500.0,699000.0,339500.0,WinMart,105.9
+G0939,2,Sữa bột hương vani Glucerna lon 800g (1 Lon),Sua,,929000.0,969000.0,929000.0,WinMart,4.3
+G0940,2,Sữa chua Hy Lạp nguyên chất Farmers Union hộp 500g,Sua,,199300.0,159000.0,159000.0,KingFoodMart,25.3
+G0941,2,Lốc sữa tiệt trùng Fristi Lab táo Dutch Lady hộp 80ml (6 Hộp,Sua,,22000.0,25900.0,22000.0,WinMart,17.7
+G0942,2,Sữa chua uống hương cam Betagen chai 700ml,Sua,,37200.0,21900.0,21900.0,KingFoodMart,69.9
+G0943,2,Sữa chua uống hương dâu Betagen chai 300ml (1 Chai),Sua,,37200.0,21900.0,21900.0,KingFoodMart,69.9
+G0944,2,Sữa chua uống probi hương việt quất Vinamilk lốc 5 chai x 65,Sua,,25500.0,24900.0,24900.0,KingFoodMart,2.4
+G0945,2,Sữa đậu nành canxi Fami ít đường gói 200ml,Sua,,3700.0,4900.0,3700.0,WinMart,32.4
+G0946,2,Lốc sữa chua uống dâu Yomost 170ml (4 Hộp),Sua,,27900.0,31900.0,27900.0,WinMart,14.3
+G0948,2,Lốc sữa chua uống bạc hà & việt quất Yomost hộp 170ml (4 Hộp,Sua,,27900.0,31900.0,27900.0,WinMart,14.3
+G0949,2,Sữa tươi thanh trùng có đường Đà Lạt Milk hộp 450ml,Sua,,11500.0,26900.0,11500.0,WinMart,133.9
+G0950,2,Sữa tiệt trùng dâu Dutch Lady gói 180ml (1 Gói),Sua,,7600.0,8500.0,7600.0,WinMart,11.8
+G0951,2,Sữa tiệt trùng socola Dutch Lady gói 180ml (1 Gói),Sua,,7600.0,8500.0,7600.0,WinMart,11.8
+G0952,2,Lốc sữa tươi tiệt trùng có đường TH True Milk 180ml (4 Hộp),Sua,,20400.0,26900.0,20400.0,WinMart,31.9
+G0953,2,Lốc sữa hạt đậu nành óc chó Vinamilk hộp 180ml (4 Hộp),Sua,,30600.0,30000.0,30000.0,KingFoodMart,2.0
+G0954,2,Lốc sữa tươi tiệt trùng ít đường Kun hộp 180ml (4 Hộp),Sua,,20400.0,34900.0,20400.0,WinMart,71.1
+G0955,2,Sữa tiệt trùng ít béo Meadow fresh hộp 1 lít,Sua,,49400.0,47900.0,47900.0,KingFoodMart,3.1
+G0956,2,Sữa tươi thanh trùng không đường Delifres chai 900ml,Sua,,26700.0,14159.0,14159.0,KingFoodMart,88.6
+G0957,2,Sữa chua uống không béo Betagen 4x85ML (1 Lốc),Sua,,21800.0,24900.0,21800.0,WinMart,14.2
+G0958,2,Sữa chua uống lên men Yakult lốc 65ml,Sua,,26000.0,25900.0,25900.0,KingFoodMart,0.4
+G0959,2,Sữa chua uống hương tự nhiên Betagen chai 700ml,Sua,,21800.0,26900.0,21800.0,WinMart,23.4
+G0960,2,Sữa chua uống Probi hương dưa gang Vinamilk lốc 5 chai x 65m,Sua,,25500.0,24900.0,24900.0,KingFoodMart,2.4
+G0962,2,Sữa tươi tiệt trùng có đường TH True Milk bịch giấy 220ml (1,Sua,,7200.0,9900.0,7200.0,WinMart,37.5
+G0963,2,Sữa thanh trùng không đường Lothamilk chai 1760ml (1 Chai),Sua,,38900.0,28900.0,28900.0,KingFoodMart,34.6
+G0964,2,Lốc sữa chua uống Probi ít đường Vinamilk chai 130ml (4 Chai,Sua,,25500.0,24900.0,24900.0,KingFoodMart,2.4
+G0965,2,Lốc sữa tươi tiệt trùng hương dừa Vinamilk hộp 180ml (4 Hộp),Sua,,34200.0,34900.0,34200.0,WinMart,2.0
+G0966,2,Lốc sữa tươi tiệt trùng hương dâu TH True Milk 180ml (4 Hộp),Sua,,38900.0,26900.0,26900.0,KingFoodMart,44.6
+G0967,2,Sữa chua kiểu Hy Lạp không lactose Famers Union hộp 500g,Sua,,154500.0,152900.0,152900.0,KingFoodMart,1.0
+G0968,2,Sữa tươi tiệt trùng ít đường Đà Lạt Milk 220ml (1 Gói),Sua,,9500.0,9900.0,9500.0,WinMart,4.2
+G0969,2,Sữa chua uống có đường Đà Lạt Milk hộp 500ml,Sua,,33900.0,34900.0,33900.0,WinMart,2.9
+G0970,2,Sữa chua có đường Đà Lạt Milk hộp 500g (1 Hộp),Sua,,44400.0,44900.0,44400.0,WinMart,1.1
+G0971,2,Lốc sữa chua nếp cẩm Vinamilk hộp 100g (4 Hộp),Sua,,35900.0,32000.0,32000.0,KingFoodMart,12.2
+G0972,2,Sữa đặc Ngôi Sao Phương Nam xanh lá Vinamilk hộp giấy 380g,Sua,,21400.0,20900.0,20900.0,KingFoodMart,2.4
+G0973,2,Lốc sữa chua uống Probi hương dứa Vinamilk chai 65ml (5 Chai,Sua,,25500.0,24900.0,24900.0,KingFoodMart,2.4
+G0974,2,Sữa thanh trùng 4.3% Meiji 946ml (1 Hộp),Sua,,75000.0,74900.0,74900.0,KingFoodMart,0.1
+G0975,2,Sữa chua uống việt quất palgen Meiji chai 150ml,Sua,,36500.0,15900.0,15900.0,KingFoodMart,129.6
+G0976,2,Má đùi gà 3F (1 kg),Thit,,76720.0,79000.0,76720.0,WinMart,3.0
+G0977,2,Ức gà slim&fit 3F (1 Kg),Thit,,105520.0,119000.0,105520.0,WinMart,12.8
+G0979,2,Ba chỉ bò New Zealand Kiaora khay 250g,Thit,,169900.0,93000.0,93000.0,KingFoodMart,82.7
+G0980,2,Da cá vị trứng muối cay G gói 50g (1 Gói),Thuc Pham Che Bien,,15300.0,37000.0,15300.0,WinMart,141.8
+G0981,2,Chân giò hun khói Ika gói 250g (1 Gói),Thuc Pham Che Bien,,131800.0,79000.0,79000.0,KingFoodMart,66.8
+G0982,2,Xúc xích dinh dưỡng bò DHA 5 cây x 35g Vissan (1 hộp),Thuc Pham Che Bien,,22000.0,22000.0,22000.0,WinMart,0.0
+G0983,2,Chà bông heo sạch Ponnie gói 100g,Thuc Pham Che Bien,,53900.0,54500.0,53900.0,WinMart,1.1
+G0984,2,Xúc xích thịt phomai Ponnie cây 45g,Thuc Pham Che Bien,,10500.0,11000.0,10500.0,WinMart,4.8
+G0985,2,Xúc xích phô mai LC Foods gói 200g (1 Gói),Thuc Pham Che Bien,,60000.0,45000.0,45000.0,KingFoodMart,33.3
+G0986,2,Da cá vị trứng muối G gói 50g (1 Gói),Thuc Pham Che Bien,,19400.0,37000.0,19400.0,WinMart,90.7
+G0987,2,Kim chi cải thảo cắt lát Pojang hộp 500g (1 Hộp),Thuc Pham Che Bien,,44000.0,44000.0,44000.0,WinMart,0.0
+G0988,2,Xúc xích xốt tôm sữa Heo Cao Bồi ly 70g (1 Ly),Thuc Pham Che Bien,,10800.0,11300.0,10800.0,WinMart,4.6
+G0989,2,Cá chỉ khô cháy tỏi Hải Nam hộp 60g (1 Hộp),Thuc Pham Che Bien,,47900.0,53000.0,47900.0,WinMart,10.6
+G0990,2,Cá ngừ ngâm dầu Seaspimex hộp 185g (1 Hộp),Thuc Pham Che Bien,,29000.0,33100.0,29000.0,WinMart,14.1
+G0991,2,Dưa chuột ngâm Fragata hũ 345g (1 Hũ),Thuc Pham Che Bien,,77000.0,94000.0,77000.0,WinMart,22.1
+G0992,2,Oliu xanh tách hạt Latino Bella hũ 235g (1 Hũ),Thuc Pham Che Bien,,118000.0,70000.0,70000.0,KingFoodMart,68.6
+G0993,2,Cá nục kho tiêu Sea Crown lon 155g,Thuc Pham Che Bien,,16800.0,15900.0,15900.0,KingFoodMart,5.7
+G0994,2,Mứt dâu Bonne Maman Jams hũ 30g (1 Hũ),Thuc Pham Che Bien,,15300.0,24000.0,15300.0,WinMart,56.9
+G0995,2,Thịt viên 3 phút Heo Cao Bồi hộp 200g,Thuc Pham Che Bien,,31200.0,32000.0,31200.0,WinMart,2.6
+G0996,2,Hạt phỉ phết cacao Nutella hũ 350g,Thuc Pham Che Bien,,145000.0,145000.0,145000.0,WinMart,0.0
+G0997,2,Que surimi hương cua kani supreme Kani gói 250g,Thuc Pham Che Bien,,95000.0,96900.0,95000.0,WinMart,2.0
+G0998,2,Khoai tây đông lạnh sợi lớn Lutosa gói 450g (1 Gói),Thuc Pham Che Bien,,92000.0,39000.0,39000.0,KingFoodMart,135.9
+G0999,2,Bò viên CJ Cầu Tre 200g (1 gói),Thuc Pham Che Bien,,88000.0,43000.0,43000.0,KingFoodMart,104.7
+G1000,2,Bánh xếp mandu nhân thịt Bibigo gói 350g,Thuc Pham Che Bien,,35000.0,36500.0,35000.0,WinMart,4.3
+G1001,2,Bánh xếp mandu nhân thịt và bắp Bibigo gói 350g,Thuc Pham Che Bien,,35000.0,65000.0,35000.0,WinMart,85.7
