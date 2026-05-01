@@ -15,7 +15,7 @@ class KingFoodMartAPIScraper:
 
     BASE_API = "https://onelife-api.kingfoodmart.com/v1/products/categories"
 
-    # Category IDs mapped to slugs (for reference)
+    
     CATEGORIES = {
         "213978461276998152": "trai-cay",
         "176149374743610649": "thit-ca-trung-thuy-hai-san",
@@ -46,7 +46,6 @@ class KingFoodMartAPIScraper:
         self.all_products = []
 
     def scrape_category(self, category_id, category_slug, limit=40):
-        """Scrape all products from a category using API."""
         products = []
         page = 1
         last_page = 1
